@@ -1,0 +1,16 @@
+# The allowed tags. scripts/validate.py rejects any tag that is not listed here.
+# To add a tag: add a line here, then use it in the data files.
+
+risk-and-safety: Risk & safety
+forecasting: Forecasting & scenarios
+data-and-trends: Data & trends
+policy-and-governance: Policy & governance
+power-and-inequality: Power & inequality
+algorithms-and-society: Algorithms & society
+work-and-labor: Work & labor
+economics: Economics
+geopolitics: Geopolitics
+philosophy-and-ethics: Philosophy & ethics
+environment: Environment
+careers: Careers
+news-and-current-events: News & current events

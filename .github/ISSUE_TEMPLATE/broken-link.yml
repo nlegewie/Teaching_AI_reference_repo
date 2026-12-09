@@ -1,0 +1,17 @@
+name: Report a broken link or outdated entry
+description: Tell us when a link no longer works or a description is out of date.
+title: "Fix: "
+labels: [broken-link]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true

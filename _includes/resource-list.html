@@ -1,0 +1,25 @@
+{% assign items = include.items %}
+{% if items and items.size > 0 %}
+<div class="filters">
+  <input type="search" class="filter-text" placeholder="Search this list…" aria-label="Search this list">
+  <select class="filter-level" aria-label="Filter by level">
+    <option value="">All levels</option>
+    <option value="intro">Intro</option>
+    <option value="intermediate">Intermediate</option>
+    <option value="advanced">Advanced</option>
+  </select>
+  <select class="filter-tag" aria-label="Filter by topic">
+    <option value="">All topics</option>
+    {% assign used = "" | split: "" %}
+    {% for i in items %}{% for t in i.tags %}{% assign used = used | push: t %}{% endfor %}{% endfor %}
+    {% assign used = used | uniq | sort %}
+    {% for t in used %}<option value="{{ t }}">{{ site.data.tags[t] | default: t }}</option>{% endfor %}
+  </select>
+  <span class="filter-count"></span>
+</div>
+<div class="cards">
+  {% for item in items %}{% include card.html item=item %}{% endfor %}
+</div>
+{% else %}
+<p class="empty">Coming soon.</p>
+{% endif %}

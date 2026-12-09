@@ -1,0 +1,132 @@
+# Books
+# One entry per book. See CONTRIBUTING.md for what each field means.
+
+- title: "Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy"
+  author: Cathy O'Neil
+  year: 2016
+  url: https://en.wikipedia.org/wiki/Weapons_of_Math_Destruction
+  type: book
+  description: >-
+    A data scientist shows how algorithms in hiring, lending, policing, and education
+    can punish the poor and deepen inequality. O'Neil wrote it before the current AI
+    boom, but her argument about opaque, large-scale scoring systems still holds.
+    Short and very readable.
+  level: intro
+  tags: [power-and-inequality, algorithms-and-society]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: The Age of Surveillance Capitalism
+  author: Shoshana Zuboff
+  year: 2019
+  url: https://en.wikipedia.org/wiki/The_Age_of_Surveillance_Capitalism
+  type: book
+  description: >-
+    Zuboff argues that tech companies turn our behavior into data, use it to predict
+    what we will do, and sell those predictions. A big, influential book about power in
+    the digital economy. It is long and dense: the introduction and first chapters give
+    you the core argument.
+  level: intermediate
+  tags: [power-and-inequality, economics]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: "Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence"
+  author: Kate Crawford
+  year: 2021
+  url: https://en.wikipedia.org/wiki/Atlas_of_AI
+  type: book
+  description: >-
+    Crawford traces what AI is made of: mined minerals, energy, underpaid labor, and
+    data collected without consent. She argues that AI concentrates power in the hands
+    of a few states and companies.
+  level: intermediate
+  tags: [power-and-inequality, work-and-labor, environment]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: "Superintelligence: Paths, Dangers, Strategies"
+  author: Nick Bostrom
+  year: 2014
+  url: https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies
+  type: book
+  description: >-
+    The book that put AI risk on the map for many researchers. Bostrom asks what
+    happens if we build machines much smarter than us, and why controlling them could be
+    very hard. Dense and philosophical, and written long before today's chatbots.
+  level: advanced
+  tags: [risk-and-safety, philosophy-and-ethics]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: "Life 3.0: Being Human in the Age of Artificial Intelligence"
+  author: Max Tegmark
+  year: 2017
+  url: https://en.wikipedia.org/wiki/Life_3.0
+  type: book
+  description: >-
+    The MIT physicist Max Tegmark sketches possible futures with advanced AI, from
+    utopia to catastrophe, and asks which one we actually want. An accessible way into
+    the big-picture questions.
+  level: intro
+  tags: [forecasting, risk-and-safety, philosophy-and-ethics]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: "Human Compatible: Artificial Intelligence and the Problem of Control"
+  author: Stuart Russell
+  year: 2019
+  url: https://en.wikipedia.org/wiki/Human_Compatible
+  type: book
+  description: >-
+    Russell co-wrote the standard AI textbook. Here he argues that building machines
+    to pursue fixed goals is dangerous, and proposes AI that stays uncertain about what
+    humans want. Written for a general audience.
+  level: intermediate
+  tags: [risk-and-safety, philosophy-and-ethics]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: "Chip War: The Fight for the World's Most Critical Technology"
+  author: Chris Miller
+  year: 2022
+  url: https://en.wikipedia.org/wiki/Chip_War
+  type: book
+  description: >-
+    The economic historian Chris Miller tells the story of computer chips, from Silicon
+    Valley to Taiwan, and shows why they sit at the center of the rivalry between the US
+    and China. Helps you understand why computing power and export controls matter so
+    much in AI policy.
+  level: intro
+  tags: [geopolitics, economics, policy-and-governance]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: "Obsolete: The AI Industry's Trillion-Dollar Race to Replace Us, and How to Stop It"
+  author: Garrison Lovely
+  year: 2026
+  url: https://www.obsoletebook.org
+  type: book
+  description: >-
+    The journalist Garrison Lovely interviewed hundreds of people in and around the AI
+    industry. He argues that AI companies are racing to build systems that could make
+    human workers and decision makers obsolete, and that the public can still change
+    course. Very recent, so it reflects the industry as it stands today.
+  level: intro
+  tags: [risk-and-safety, power-and-inequality, policy-and-governance]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: "Ghost Work: How to Stop Silicon Valley from Building a New Global Underclass"
+  author: Mary L. Gray & Siddharth Suri
+  year: 2019
+  url: https://ghostwork.info
+  type: book
+  description: >-
+    An anthropologist and a computer scientist study the hidden workers who label data,
+    moderate content, and fix what automated systems get wrong. A close look at the
+    human labor behind AI.
+  level: intro
+  tags: [work-and-labor, power-and-inequality]
+  added: 2026-12-09
+  checked: 2026-12-09

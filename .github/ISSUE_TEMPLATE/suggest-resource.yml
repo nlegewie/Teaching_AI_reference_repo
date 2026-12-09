@@ -1,0 +1,32 @@
+name: Suggest a resource
+description: Recommend a person, group, book, podcast, or video for the list.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Section
+      options: [People & groups, Books, Podcasts, Videos]
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title or name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should it be on the list?
+      description: One or two sentences are enough. Who is it good for?
+    validations:
+      required: true

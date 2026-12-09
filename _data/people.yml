@@ -1,0 +1,110 @@
+# People and groups
+# One entry per person or organization. See CONTRIBUTING.md for what each field means.
+
+- title: Zvi Mowshowitz
+  url: https://thezvi.substack.com
+  type: newsletter
+  description: >-
+    Zvi writes very long weekly roundups on everything happening in AI: new models,
+    papers, policy fights, and the online debate around them. He comes from the
+    rationalist community and takes existential risk from AI seriously. Great for
+    staying current, but expect insider jargon and posts that take an hour to read.
+  start_with: Skim the headings of one weekly roundup and read only the sections you care about.
+  level: intermediate
+  tags: [news-and-current-events, risk-and-safety, policy-and-governance]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: Forethought
+  url: https://www.forethought.org
+  type: research group
+  description: >-
+    A small research nonprofit that asks how we should prepare for very fast AI
+    progress. Its researchers (among them the philosopher Will MacAskill) write about
+    an "intelligence explosion," concentration of power, and the moral status of
+    digital minds. Long, careful essays for readers who want to think about AI strategy.
+  start_with: '"Preparing for the Intelligence Explosion" (MacAskill & Moorhouse, 2025).'
+  level: advanced
+  tags: [risk-and-safety, forecasting, philosophy-and-ethics]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: Epoch AI
+  url: https://epoch.ai
+  type: research group
+  description: >-
+    A research institute that collects data on what drives AI progress: computing
+    power, training data, hardware, and costs. Its charts and data sets are free to
+    use. Go here when you need numbers rather than opinions.
+  start_with: The "Data on AI" section of the website.
+  level: intro
+  tags: [data-and-trends, forecasting]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: AI Futures Project (AI 2027 & AI 2040)
+  url: https://www.aifutures.org
+  type: research group
+  description: >-
+    Daniel Kokotajlo, a former OpenAI researcher, and his colleagues write detailed
+    scenarios of how the next years of AI might unfold. AI 2027 (2025) shows step by
+    step how AI could overtake humans within a few years. AI 2040: Plan A (2026)
+    describes what they think should happen instead: the US and China agree on a
+    verified deal that delays superintelligence until 2040. Many researchers dispute
+    these fast timelines, so read the scenarios as a way to think through consequences.
+  start_with: AI 2027 at [ai-2027.com](https://ai-2027.com).
+  level: intro
+  tags: [forecasting, risk-and-safety, geopolitics]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: Miles Brundage
+  url: https://www.milesbrundage.com
+  type: person
+  description: >-
+    Miles Brundage worked on AI policy at OpenAI for six years and left in 2024. He
+    writes about how governments and companies should deal with increasingly capable
+    AI. A good insider view on AI governance.
+  level: intermediate
+  tags: [policy-and-governance, risk-and-safety]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: Garrison Lovely
+  url: https://garrisonlovely.com/writing
+  type: person
+  description: >-
+    A freelance journalist who covers the AI industry and AI risk, with bylines in
+    The New York Times, The Guardian, and Jacobin, among others. He combines concern
+    about extreme AI risks with a left-wing critique of corporate power. His book
+    Obsolete is also on this list.
+  level: intro
+  tags: [risk-and-safety, power-and-inequality, policy-and-governance]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: Toby Ord
+  url: https://www.tobyord.com/writings
+  type: person
+  description: >-
+    An Oxford philosopher who wrote The Precipice (2020), a book about existential
+    risks to humanity. He rates AI as the largest of them. His recent essays look at
+    how AI scaling works and what that means for the future. Clear writing, even on
+    technical questions.
+  start_with: The Precipice, or one of his recent essays on AI scaling.
+  level: intermediate
+  tags: [risk-and-safety, philosophy-and-ethics, forecasting]
+  added: 2026-12-09
+  checked: 2026-12-09
+
+- title: Benjamin Todd
+  url: https://benjamintodd.org
+  type: person
+  description: >-
+    Co-founder of 80,000 Hours, a nonprofit that gives career advice for people who
+    want to do good. He writes about where AI is heading and what that means for jobs
+    and careers. Especially useful if you are thinking about your own future.
+  level: intro
+  tags: [work-and-labor, forecasting, careers]
+  added: 2026-12-09
+  checked: 2026-12-09

@@ -1,0 +1,17 @@
+# The sections of the site. `data` is the file name in _data/ (without .yml).
+- name: People & groups
+  data: people
+  url: /people/
+  blurb: Writers, researchers, and organizations worth following.
+- name: Books
+  data: books
+  url: /books/
+  blurb: Books for a deeper look at one topic.
+- name: Podcasts
+  data: podcasts
+  url: /podcasts/
+  blurb: Podcasts and single episodes to listen to on the go.
+- name: Videos
+  data: videos
+  url: /videos/
+  blurb: Talks, explainers, and documentaries.

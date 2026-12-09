@@ -1,0 +1,24 @@
+---
+layout: default
+---
+
+<h1>Understanding AI: a reading list</h1>
+
+<p class="lead">AI is changing how we work, learn, and govern ourselves. This collection points you to the people, books, podcasts, and videos that help you make sense of it. I update it regularly.</p>
+
+<div class="section-grid">
+<a href="{{ '/top-picks/' | relative_url }}"><strong>Top picks</strong><span>Short on time? Start here.</span></a>
+{%- for c in site.data.categories -%}
+{%- assign n = site.data[c.data] | size -%}
+<a href="{{ c.url | relative_url }}"><strong>{{ c.name }}</strong><span>{{ c.blurb }}{% if n > 0 %} ({{ n }}){% else %} (coming soon){% endif %}</span></a>
+{%- endfor -%}
+</div>
+
+<h2>How to use this list</h2>
+<ul>
+  <li><strong>Levels.</strong> Every entry has a level. <em>Intro</em> needs no background. <em>Intermediate</em> assumes you have read a bit already. <em>Advanced</em> is long, technical, or written for specialists.</li>
+  <li><strong>Topics.</strong> Use the topic filter on each page to find what fits your question, for example <em>Work &amp; labor</em> or <em>Geopolitics</em>.</li>
+  <li><strong>Perspectives differ.</strong> The people on this list disagree with each other, sometimes sharply. That is on purpose. Read across camps, and ask who is writing and why.</li>
+</ul>
+
+<p>Missing something? <a href="{{ site.repository_url }}/issues/new/choose">Suggest a resource</a>.</p>

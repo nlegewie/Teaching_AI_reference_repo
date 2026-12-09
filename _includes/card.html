@@ -1,0 +1,12 @@
+{% assign item = include.item %}
+<article class="card" data-level="{{ item.level }}" data-tags="{{ item.tags | join: ' ' }}">
+  <h3><a href="{{ item.url }}">{{ item.title }}</a>{% if item.top_pick %} <span class="badge">Top pick</span>{% endif %}</h3>
+  {% if item.author %}<p class="meta">{{ item.author }}{% if item.year %} ({{ item.year }}){% endif %}</p>
+  {% elsif item.type %}<p class="meta">{{ item.type | capitalize }}{% if item.length %} · {{ item.length }}{% endif %}</p>{% endif %}
+  <p>{{ item.description }}</p>
+  {% if item.start_with %}<p class="start"><strong>Start with:</strong> {{ item.start_with | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+  <p class="labels">
+    <span class="level level-{{ item.level }}">{{ item.level }}</span>
+    {% for t in item.tags %}<span class="tag">{{ site.data.tags[t] | default: t }}</span>{% endfor %}
+  </p>
+</article>

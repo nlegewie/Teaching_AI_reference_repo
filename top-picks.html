@@ -1,0 +1,17 @@
+---
+layout: default
+title: Top picks
+permalink: /top-picks/
+---
+
+<h1>Top picks</h1>
+
+<p class="lead">Short on time? Start here. These are the resources I would recommend first, across all sections.</p>
+
+{% assign picks = "" | split: "" %}
+{% for c in site.data.categories %}
+  {% assign found = site.data[c.data] | where: "top_pick", true %}
+  {% for f in found %}{% assign picks = picks | push: f %}{% endfor %}
+{% endfor %}
+
+{% include resource-list.html items=picks %}
