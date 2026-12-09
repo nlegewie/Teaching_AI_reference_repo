@@ -38,6 +38,10 @@ This repository is a curated list of resources about AI for students. Nico (Prof
 4. Run `python3 scripts/validate.py` and fix any errors.
 5. Show Nico the new entry before committing.
 
+## Choosing the level
+
+Apply the rubric in CONTRIBUTING.md ("Levels: how accessible is it?") strictly. The level is about accessibility only, not length. Well-written popular non-fiction that needs no prior knowledge is intro; reserve intermediate for material that is more abstract, argument-heavy, or partly technical. In your summary to Nico, give one sentence explaining each level you chose.
+
 ## Writing style for descriptions
 
 Use the `my-writing-style` skill if it is available (casual professional register). The short version:

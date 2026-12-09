@@ -26,9 +26,19 @@ All content lives in the `_data/` folder. Each section has its own file. You can
 - **Indentation matters.** Use two spaces, never tabs. Every entry starts with `- ` at the start of a line.
 - **Quotes.** If a title contains a colon, put the whole title in double quotes.
 - **Tags.** Use only the tags in `_data/tags.yml`. To add a new one, add it there first.
-- **Levels.** *Intro* needs no background. *Intermediate* assumes some reading. *Advanced* is long, technical, or written for specialists.
+- **Levels.** See the rubric below.
 
 If you make a mistake, the "Validate data" check on GitHub turns red and tells you what is wrong. You can also run it yourself with `python3 scripts/validate.py`.
+
+## Levels: how accessible is it?
+
+The level says how much a reader needs to bring, not how long the resource is.
+
+- **Intro:** written for general readers. It assumes no knowledge of AI or the debates around it, and explains the terms it uses, often through stories and concrete cases. Well-written popular non-fiction (e.g. *Weapons of Math Destruction*, *Chip War*) lands here, as do good explainer videos and podcast episodes.
+- **Intermediate:** written for a general audience, but more abstract or argument-heavy. It introduces key terms but moves on quickly, or has sections that get technical or philosophical. Knowing a bit about AI debates helps.
+- **Advanced:** written for people who already know the debates and their vocabulary, or for specialists. Insider jargon, dense theory, or technical detail.
+
+When in doubt, ask: could a first-semester student with no interest in tech follow this without looking things up? If yes, it is intro. If they would get the gist but miss some references or arguments, it is intermediate. If they would get lost, it is advanced.
 
 ## Writing descriptions
 

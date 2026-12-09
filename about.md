@@ -16,7 +16,7 @@ Each entry should help you understand how AI works, where it is heading, or what
 
 - **Description:** what it is and why it is worth your time.
 - **Start with:** for people and groups, a good first piece to read.
-- **Level:** *Intro*, *Intermediate*, or *Advanced*.
+- **Level:** how accessible it is. *Intro* needs no prior knowledge. *Intermediate* is written for a general audience but is more abstract or argument-heavy. *Advanced* assumes you already know the debates and their vocabulary.
 - **Topics:** what it is mainly about.
 
 ## Suggest something

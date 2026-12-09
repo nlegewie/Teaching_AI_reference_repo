@@ -10,7 +10,7 @@
     rationalist community and takes existential risk from AI seriously. Great for
     staying current, but expect insider jargon and posts that take an hour to read.
   start_with: Skim the headings of one weekly roundup and read only the sections you care about.
-  level: intermediate
+  level: advanced
   tags: [news-and-current-events, risk-and-safety, policy-and-governance]
   added: 2026-12-09
   checked: 2026-12-09
@@ -37,7 +37,7 @@
     power, training data, hardware, and costs. Its charts and data sets are free to
     use. Go here when you need numbers rather than opinions.
   start_with: The "Data on AI" section of the website.
-  level: intro
+  level: intermediate
   tags: [data-and-trends, forecasting]
   added: 2026-12-09
   checked: 2026-12-09
@@ -53,7 +53,7 @@
     verified deal that delays superintelligence until 2040. Many researchers dispute
     these fast timelines, so read the scenarios as a way to think through consequences.
   start_with: AI 2027 at [ai-2027.com](https://ai-2027.com).
-  level: intro
+  level: intermediate
   tags: [forecasting, risk-and-safety, geopolitics]
   added: 2026-12-09
   checked: 2026-12-09
@@ -65,7 +65,7 @@
     Miles Brundage worked on AI policy at OpenAI for six years and left in 2024. He
     writes about how governments and companies should deal with increasingly capable
     AI. A good insider view on AI governance.
-  level: intermediate
+  level: advanced
   tags: [policy-and-governance, risk-and-safety]
   added: 2026-12-09
   checked: 2026-12-09
@@ -78,7 +78,7 @@
     The New York Times, The Guardian, and Jacobin, among others. He combines concern
     about extreme AI risks with a left-wing critique of corporate power. His book
     Obsolete is also on this list.
-  level: intro
+  level: intermediate
   tags: [risk-and-safety, power-and-inequality, policy-and-governance]
   added: 2026-12-09
   checked: 2026-12-09
@@ -103,8 +103,8 @@
   description: >-
     Co-founder of 80,000 Hours, a nonprofit that gives career advice for people who
     want to do good. He writes about where AI is heading and what that means for jobs
-    and careers. Especially useful if you are thinking about your own future.
-  level: intro
+    and careers.
+  level: intermediate
   tags: [work-and-labor, forecasting, careers]
   added: 2026-12-09
   checked: 2026-12-09

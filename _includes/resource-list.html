@@ -4,9 +4,8 @@
   <input type="search" class="filter-text" placeholder="Search this list…" aria-label="Search this list">
   <select class="filter-level" aria-label="Filter by level">
     <option value="">All levels</option>
-    <option value="intro">Intro</option>
-    <option value="intermediate">Intermediate</option>
-    <option value="advanced">Advanced</option>
+    {% assign levels = "intro,intermediate,advanced" | split: "," %}
+    {% for l in levels %}{% assign n = items | where: "level", l | size %}{% if n > 0 %}<option value="{{ l }}">{{ l | capitalize }}</option>{% endif %}{% endfor %}
   </select>
   <select class="filter-tag" aria-label="Filter by topic">
     <option value="">All topics</option>
