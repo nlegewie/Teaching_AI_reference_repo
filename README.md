@@ -1,4 +1,4 @@
-# Teaching AI: Reading List
+# AI ressources
 
 A curated collection of resources for understanding AI and its effects on society: people and groups to follow, books, podcasts, and videos.
 
