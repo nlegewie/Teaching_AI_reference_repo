@@ -10,7 +10,6 @@
     A data scientist shows how algorithms in hiring, lending, policing, and education
     can punish the poor and deepen inequality. O'Neil wrote it before the current AI
     boom, but her argument about opaque, large-scale scoring systems still holds.
-    Short and very readable.
   level: intro
   tags: [power-and-inequality, algorithms-and-society]
   added: 2026-12-09
@@ -23,8 +22,8 @@
   type: book
   description: >-
     Zuboff argues that tech companies turn our behavior into data, use it to predict
-    what we will do, and sell those predictions. A big, influential book about power in
-    the digital economy. It is long and dense: the introduction and first chapters give
+    what we will do, and sell those predictions. A very influential book about power in
+    the digital economy. It's long and dense: the introduction and first chapters give
     you the core argument.
   level: intermediate
   tags: [power-and-inequality, economics]

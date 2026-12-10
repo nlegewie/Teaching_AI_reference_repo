@@ -1142,3 +1142,123 @@
   tags: [risk-and-safety, policy-and-governance]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Understanding the moral status of digital minds
+  author: Cody Fenwick (80,000 Hours)
+  year: 2024
+  url: https://80000hours.org/problem-profiles/moral-status-digital-minds/
+  type: article
+  description: >-
+    Could AI systems one day be conscious, and would we then owe them moral
+    consideration? This profile walks you through expert surveys and the main ways
+    to test for consciousness. It explains why each test falls short. Its point:
+    mistakes in both directions are costly. We could mistreat beings that can
+    suffer, or give rights to systems that cannot. From 80,000 Hours, a career advice nonprofit close to effective altruism.
+    Long (about 11,600 words) and partly philosophical.
+  level: intro
+  tags: [philosophy-and-ethics, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Gradual disempowerment
+  author: Cody Fenwick (80,000 Hours)
+  year: 2025
+  url: https://80000hours.org/problem-profiles/gradual-disempowerment/
+  type: article
+  description: >-
+    A short introduction to a risk that needs no rogue AI. Companies and states could
+    hand more and more decisions to AI to keep up with competitors. Step by step,
+    humans could lose their grip on the economy, politics, and culture. The profile
+    sums up the argument of the "Gradual Disempowerment" paper (also on this list)
+    and lists reasons to doubt it. From 80,000 Hours, a career advice nonprofit
+    close to effective altruism. Under 2,000 words.
+  level: intro
+  tags: [risk-and-safety, power-and-inequality, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Catastrophic AI misuse
+  author: The 80,000 Hours team
+  year: 2025
+  url: https://80000hours.org/problem-profiles/catastrophic-ai-misuse/
+  type: article
+  description: >-
+    How could people use AI to cause a catastrophe? This profile focuses on
+    bioweapons and cyberattacks, plus weapons nobody can foresee yet. It argues that
+    AI could speed up science so much that dangerous tools arrive before the
+    safeguards do. It also lists responses, from screening orders for synthetic DNA to
+    international treaties. From 80,000 Hours, a career advice nonprofit close to
+    effective altruism. About 2,200 words.
+  level: intro
+  tags: [risk-and-safety, policy-and-governance, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Using AI to enhance societal decision making
+  author: Zershaaneh Qureshi (80,000 Hours)
+  year: 2025
+  url: https://80000hours.org/problem-profiles/ai-enhanced-decision-making/
+  type: article
+  description: >-
+    A more hopeful profile. If AI speeds up progress, societies will face bigger
+    decisions with less time to make them. Qureshi argues that AI tools for
+    fact-checking, forecasting, and negotiation could help us decide better, and that
+    we should build them faster. She takes the objections seriously, for example that
+    the same tools could be misused. 80,000 Hours, a career advice nonprofit close to
+    effective altruism, rates this area "sometimes recommended", below its top
+    problems. About 3,700 words.
+  level: intro
+  tags: [policy-and-governance, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Loss of control
+  author: Cody Fenwick, Zershaaneh Qureshi (80,000 Hours)
+  year: 2026
+  url: https://80000hours.org/problem-profiles/loss-of-control/
+  type: article
+  description: >-
+    The main case from 80,000 Hours, a career advice nonprofit close to effective
+    altruism, for why AI could slip out of human control. The organization ranks this
+    as the world's most pressing problem. The authors argue in five steps: people will
+    build AI with long-term goals, such AI may seek power, and safeguards may not keep
+    up. They cite expert surveys with very different risk estimates and answer ten
+    objections. Long (about 12,000 words), but it explains its technical terms.
+  level: intro
+  tags: [risk-and-safety, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Extreme power concentration
+  author: Rose Hadshar (80,000 Hours)
+  year: 2025
+  url: https://80000hours.org/problem-profiles/extreme-power-concentration/
+  type: article
+  description: >-
+    Advanced AI could let a small group gain more control over economies, militaries,
+    and governments than anyone has had before. Hadshar explains how. Automation could
+    concentrate economic power, and AI could help with power grabs or with shaping
+    what people believe. She opens with a fictional scenario. From 80,000 Hours, a
+    career advice nonprofit close to effective altruism. Pairs well with Torges' "Paths to extreme power concentration"
+    on this list. Long (about 7,500 words) and heavily footnoted.
+  level: intro
+  tags: [power-and-inequality, policy-and-governance, risk-and-safety, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Stable totalitarianism
+  author: Stephen Clare (80,000 Hours)
+  year: 2024
+  url: https://80000hours.org/problem-profiles/risks-of-stable-totalitarianism/
+  type: article
+  description: >-
+    What if a totalitarian regime took over most of the world and never fell? No
+    regime in history has managed that. Clare argues that AI, mass surveillance, and
+    autonomous weapons could change this. His rough estimate is a 0.3% chance in the
+    next century, and he stresses how uncertain it is. 80,000 Hours, a career advice
+    nonprofit close to effective altruism, sees the problem as important but less
+    urgent than its top priorities. About 4,900 words.
+  level: intro
+  tags: [power-and-inequality, policy-and-governance, risk-and-safety, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
