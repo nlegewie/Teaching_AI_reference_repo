@@ -60,3 +60,34 @@
   tags: [economics, work-and-labor, power-and-inequality]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Elements of AI
+  author: University of Helsinki and MinnaLearn
+  url: https://www.elementsofai.com
+  type: course
+  description: >-
+    A free online course from the University of Helsinki and the company MinnaLearn.
+    The first part, "Introduction to AI", explains in six chapters what AI is, how
+    machine learning and neural networks work, and what AI means for society. You
+    need no programming and no complicated math. More than a million people have
+    taken it, in many languages, including German. Plan a few hours per chapter.
+    The certificate is free. The second part, "Building AI", needs basic Python.
+  level: intro
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Ethics of AI
+  author: University of Helsinki
+  url: https://ethics-of-ai.mooc.fi
+  type: course
+  description: >-
+    A free online course from the University of Helsinki, the same university behind
+    Elements of AI. Seven chapters ask practical ethical questions: Who is responsible
+    when AI causes harm? Should we understand how AI works? Should AI avoid
+    discrimination? How does it relate to human rights? You work through it at your
+    own pace. If you pass, you get a free certificate.
+  level: intro
+  tags: [philosophy-and-ethics, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10

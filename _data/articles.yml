@@ -1108,3 +1108,37 @@
   tags: [policy-and-governance, risk-and-safety, forecasting]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: AISafety.info
+  author: Robert Miles and volunteers
+  url: https://aisafety.info
+  type: website
+  description: >-
+    A website that answers common questions about AI safety in short articles. Rob
+    Miles (see his YouTube channel under Videos) founded it, and a group of volunteers
+    keeps it up. The site argues that AI smarter than humans may come soon and could
+    even lead to human extinction. It has basic and advanced articles and a chatbot,
+    "Stampy", that answers your questions. The site itself warns that the chatbot can
+    be wrong, so check its sources.
+  start_with: The "Intro to AI safety" series, ten short articles that build the case step by step.
+  level: intro
+  tags: [risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: International AI Safety Report
+  author: Yoshua Bengio (lead) and more than 100 experts
+  year: 2026
+  url: https://internationalaisafetyreport.org
+  type: report
+  description: >-
+    An annual review of what science knows about the abilities and risks of
+    general-purpose AI, such as chatbots. Turing Award winner Yoshua Bengio leads it.
+    More than 100 independent experts write it, and a panel nominated by over 30
+    countries and international organizations advises them. The second edition came
+    out in February 2026. The full report is long. Start with the summaries.
+  start_with: The three-page Executive Summary, then the 20-page Extended Summary for Policymakers.
+  level: intro
+  tags: [risk-and-safety, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10

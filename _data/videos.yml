@@ -136,8 +136,7 @@
     and former head of AI at Tesla, walks you through the whole process: training on
     internet text, tokens, fine-tuning on conversations, reinforcement learning, and
     why models hallucinate. He made it for a general audience and draws everything
-    step by step. The catch is the length (three and a half hours). Use the chapter
-    marks and watch it in parts.
+    step by step.
   level: intermediate
   tags: [algorithms-and-society]
   top_pick: true
@@ -308,6 +307,39 @@
     York podcaster who cloned himself with AI and a low-paid click worker in Kenya who
     trains AI. Cory Doctorow and Melanie Mitchell, among others, comment. Good for
     thinking about what AI does to the information you find online.
+  level: intro
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Robert Miles AI Safety
+  author: Robert Miles
+  url: https://www.youtube.com/@RobertMilesAI
+  type: channel
+  description: >-
+    A YouTube channel with "videos about artificial intelligence safety research, for
+    everyone". Miles studied computer science and first explained AI safety on the
+    Computerphile channel. He takes the risk of AI going badly wrong seriously and
+    explains research ideas, for example how an AI can reach the goal you set in a
+    way you did not intend. Clear and often funny. He also founded AISafety.info (see
+    Articles).
+  level: intro
+  tags: [risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Large Language Models explained briefly
+  author: Grant Sanderson (3Blue1Brown)
+  year: 2024
+  url: https://www.youtube.com/watch?v=LPZh9BOjkQs
+  type: video
+  length: "8 min"
+  description: >-
+    A short animated explainer of how chatbots like ChatGPT work. Grant Sanderson made
+    it for an exhibit at the Computer History Museum. He shows that a language model
+    is a giant mathematical function that predicts the next word, and how training on
+    huge amounts of text and human feedback shapes it. The animations make the ideas
+    easy to follow. It explains how the models work, not where they go wrong.
   level: intro
   tags: [algorithms-and-society]
   added: 2026-12-10
