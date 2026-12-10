@@ -55,3 +55,1056 @@
   top_pick: true
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Why I worry about superhuman AI persuasion
+  author: Linch (Forethought)
+  year: 2026
+  url: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion
+  type: article
+  description: >-
+    An essay from Forethought, a research nonprofit on AI strategy. The author argues
+    that AI is already about as persuasive as skilled humans and may soon beat the most
+    persuasive people. That could help AI systems or small groups gain power
+    without force, and could harm public debate even without a takeover. The essay ends
+    with proposals, such as not training models to maximize persuasion. Written from an AI
+    safety perspective, for readers who know that debate. About 25 minutes.
+  level: advanced
+  tags: [risk-and-safety, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The case for AGI by 2030
+  author: Benjamin Todd
+  year: 2025
+  url: https://benjamintodd.org/p/the-case-for-agi-by-2030
+  type: article
+  description: >-
+    Benjamin Todd, who has written about AI since 2014, explains why AGI could
+    plausibly arrive by 2030. The essay walks through the
+    four drivers of recent progress and the bottlenecks (chips, power, talent) that could
+    slow things down around 2030. It also gives the strongest counterarguments. First
+    published in 2025, updated in October 2026. Long (about an hour), but it explains
+    its technical terms, and there is an audio version.
+  level: intermediate
+  tags: [forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "How AI-driven feedback loops could make things very crazy, very fast: a primer"
+  author: Benjamin Todd
+  year: 2025
+  url: https://benjamintodd.org/p/how-ai-driven-feedback-loops-could
+  type: article
+  description: >-
+    A primer on the "intelligence explosion." Todd describes three feedback loops: AI
+    speeding up AI research, AI speeding up science and technology, and robots building
+    more robots. Together they could speed up change in society by 10 or even 100
+    times. The essay is honest that economists and financial markets remain skeptical.
+    Long, but written for curious readers and with most terms explained.
+  level: intermediate
+  tags: [forecasting, economics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All"
+  author: Eli Lifland, Brendan Halstead, Daniel Kokotajlo and others (AI Futures Project)
+  year: 2026
+  url: https://blog.aifutures.org/p/q35-timelines-update-looks-like-the
+  type: article
+  description: >-
+    The team behind AI 2027 updates its forecasts. A November 2026 report by METR found
+    that AI is roughly doubling the speed of AI research at Anthropic. The authors now
+    expect an AI that outperforms the best human AI researchers in 2027 and call for
+    pausing or slowing frontier AI development. Very long and full of in-house
+    abbreviations (SAR, TED-AI, ECI). Read the AI 2027 entry first.
+  level: advanced
+  tags: [forecasting, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Updates from METR report: timelines vs intelligence explosion"
+  author: Tom Davidson (Forethought)
+  year: 2026
+  url: https://newsletter.forethought.org/p/metr-report-timelines-vs-intelligence-explosion
+  type: article
+  description: >-
+    A short post (about five minutes) on the same METR report about AI speeding up AI
+    research at Anthropic. Davidson separates two questions: does the report mean we
+    get to fully automated AI research sooner, and does it make a runaway "intelligence
+    explosion" more likely? The answer: a strong yes to the first, a moderate yes to the
+    second. Calmer than the AI Futures Project update. Assumes you know the debate.
+  level: advanced
+  tags: [forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Paths to extreme power concentration
+  author: Stefan Torges (Forethought)
+  year: 2026
+  url: https://newsletter.forethought.org/p/paths-extreme-power-concentration
+  type: article
+  description: >-
+    If superintelligent AI arrives and stays under human control, who ends up in
+    charge? Torges maps ten routes by which a tiny group could take control, from
+    autocrats and elected leaders to AI company bosses. The estimate: about a 23%
+    chance that fewer than 25 people end up controlling the future, mostly through
+    heads of government. Long, with tables and probability estimates. An AI-narrated
+    version (34 min) is in the Forethought podcast.
+  level: advanced
+  tags: [power-and-inequality, policy-and-governance, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Against SURA
+  author: Scott Alexander
+  year: 2026
+  url: https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura
+  type: article
+  description: >-
+    An argument inside the AI safety community. SURA means "Stop Unilaterally + Raise
+    Awareness": the view that AI companies or countries should stop building advanced
+    AI on their own. Scott Alexander argues this backfires if no global pause happens.
+    Then it is better that safety-minded companies stay in the race. Witty but full of
+    insider shorthand. Read it together with Zvi's reply.
+  level: advanced
+  tags: [risk-and-safety, philosophy-and-ethics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Scott Alexander's Against SURA Seems Deeply Confused
+  author: Zvi Mowshowitz
+  year: 2026
+  url: https://www.lesswrong.com/posts/ziMP83D2JYWRQ5jtu/scott-alexander-s-against-sura-seems-deeply-confused
+  type: article
+  description: >-
+    A blunt reply to Scott Alexander's "Against SURA." Zvi argues that pushing for a
+    global pause and stopping unilaterally go together. People quitting AI labs in
+    protest, Zvi says, has helped the safety side. Read it right after the original to
+    see how deep the disagreements within the AI safety community go. Long (about 45
+    minutes) and full of insider shorthand.
+  level: advanced
+  tags: [risk-and-safety, philosophy-and-ethics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AI is dramatically accelerating AI research right now
+  author: Ajeya Cotra
+  year: 2026
+  url: https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai
+  type: article
+  description: >-
+    Ajeya Cotra reads the November 2026 METR report on Anthropic as a turning point:
+    AI now makes AI research about twice as fast as a year earlier. If that speed-up
+    keeps compounding, a naive extrapolation points to superintelligence within a
+    year. Cotra concludes that the AI industry is nowhere near ready and asks for more
+    of the evidence to be made public. Written for readers who know AI safety jargon.
+  level: advanced
+  tags: [forecasting, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AI as Normal Technology
+  author: Arvind Narayanan, Sayash Kapoor
+  year: 2025
+  url: https://knightcolumbia.org/research/ai-as-normal-technology
+  type: article
+  description: >-
+    A well-known counterpoint to the "superintelligence soon" essays on this list.
+    The authors argue that AI is a powerful but normal technology. It spreads through society over decades, and people can stay in
+    control of it. Inequality and threats to democracy worry them more than AI takeover.
+    Long (about 90 minutes) and argument-heavy, with some academic terms.
+  level: intermediate
+  tags: [forecasting, policy-and-governance, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Can AI automate AI R&D yet?
+  author: David Owen, Lynette Bye (Epoch AI)
+  year: 2026
+  url: https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet
+  type: article
+  description: >-
+    Epoch AI tested whether AI agents can invent a new machine learning technique on
+    their own. The answer: not yet. The best agent reached about 15% of the gains of
+    a recently published human method, and the agents' own reports overstated their
+    results. A useful reality check next to the "intelligence explosion" pieces. Short,
+    but with technical terms that are not always explained.
+  level: intermediate
+  tags: [forecasting, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Can AI Stand In for Human Survey-Takers? Not Really"
+  author: Pew Research Center (Athena Chapekis, Aaron Smith and others)
+  year: 2026
+  url: https://www.pewresearch.org/data-labs/2026/09/30/can-ai-stand-in-for-human-survey-takers-not-really/
+  type: report
+  description: >-
+    Can AI answer surveys in place of real people? Pew gave an AI model profiles of real
+    panel members and compared its answers with theirs on nearly 300 questions. The
+    AI was off by about 12 percentage points on average, stereotyped groups, and rarely
+    said "not sure." Pew's verdict: no substitute for real surveys. Directly relevant if
+    you do survey research. Clear, with a separate methods section.
+  level: intro
+  tags: [algorithms-and-society, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: What if automating AI R&D triggers an intelligence explosion?
+  author: Alan Chan, Sören Mindermann and others (Cambridge Programme on AI Science & Policy)
+  year: 2026
+  url: https://www.governance.ai/research-paper/what-if-automating-ai-r-d-triggers-an-intelligence-explosion
+  type: report
+  description: >-
+    A 14-page working paper with an unusual author list: researchers from universities
+    and from OpenAI, Anthropic, and Microsoft, including Yoshua Bengio and Geoffrey
+    Hinton. They argue that AI is on track to do most AI research within a few years,
+    which could trigger an "intelligence explosion." They ask governments to watch this
+    closely, prepare ways to steer it, and help society adapt. Written for
+    policymakers, so fairly readable.
+  level: intermediate
+  tags: [forecasting, risk-and-safety, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "After the ChatGPT Moment: Measuring AI's Adoption"
+  author: Arden Berg, Anson Ho (Epoch AI)
+  year: 2025
+  url: https://epochai.substack.com/p/after-the-chatgpt-moment-measuring
+  type: article
+  description: >-
+    How fast is AI spreading compared with earlier technologies? Electricity and the
+    telephone took decades to reach most households. ChatGPT reached weekly use by 10%
+    of the US population in under two years. The authors also look at business
+    adoption and how much people use AI, and are open about where the data is thin.
+    Short, with clear charts. A few terms like "tokens" go unexplained.
+  level: intermediate
+  tags: [data-and-trends, economics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: How close is AI to taking my job?
+  author: Anson Ho (Epoch AI)
+  year: 2026
+  url: https://epochai.substack.com/p/how-close-is-ai-to-taking-my-job
+  type: article
+  description: >-
+    Benchmarks say little about whether AI can do a real job, Ho argues, because real
+    work is messy. So he tried it: he gave AI agents three tasks from his own job at
+    Epoch AI and describes how they failed. He expects each task to have even odds of
+    automation by 2027 to 2029. A nice model you could copy for your own field. Some
+    AI jargon.
+  level: intermediate
+  tags: [work-and-labor, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: One in five US workers now delegates tasks to AI instead of other humans
+  author: Caroline Falkman Olsson, Yafah Edelman, Amreeta Das (Epoch AI)
+  year: 2026
+  url: https://epoch.ai/publications/one-in-five-workers-delegate-work-to-ai
+  type: report
+  description: >-
+    A survey of 1,106 US workers (Epoch AI with Ipsos, July 2026) on ten common office
+    tasks. One in five now hands at least one task to AI that a colleague or contractor
+    used to do. Most of the time, though, AI helps with only part of a task. The
+    authors conclude that work is shifting between people and AI, not that whole jobs
+    disappear. Short and clear, with a methods section for the stats-minded.
+  level: intro
+  tags: [work-and-labor, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Interviewing AI researchers on automation of AI R&D
+  author: David Owen (Epoch AI)
+  year: 2024
+  url: https://epoch.ai/publications/interviewing-ai-researchers-on-automation-of-ai-rnd
+  type: report
+  description: >-
+    Could AI soon do the work of AI researchers? David Owen interviewed eight AI
+    researchers from companies, nonprofits, and universities. Most expect AI to take
+    over coding and debugging first, which already eats most of their time. They
+    disagree on how fast the rest will follow. A rare look at how researchers see
+    their own work. Some machine learning terms go unexplained.
+  level: intermediate
+  tags: [forecasting, work-and-labor]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Will AI R&D Automation Cause a Software Intelligence Explosion?
+  author: Daniel Eth, Tom Davidson (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion
+  type: report
+  description: >-
+    Once AI can do AI research, could it improve itself faster and faster, with no new
+    chips needed? The authors build a simple economic model and estimate its key number
+    from data. Their answer: quite possibly, and governments should start watching for
+    it now. Long (the audio version runs almost two hours) and partly mathematical,
+    though worked examples help. Read the summary at the top first.
+  level: advanced
+  tags: [forecasting, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The case for multi-decade AI timelines
+  author: Ege Erdil (Epoch AI)
+  year: 2025
+  url: https://epochai.substack.com/p/the-case-for-multi-decade-ai-timelines
+  type: article
+  description: >-
+    A direct reply to AI 2027 and other "AGI very soon" forecasts on this list. Erdil
+    expects AI to take over all remote work in about 20 years, not two or three. He
+    thinks spending on AI will slow down, as it did after the dotcom boom, and that
+    a lack of computing power will hold back AI research. Dense with economic and
+    hardware numbers. Read it next to the short-timeline pieces.
+  level: advanced
+  tags: [forecasting, economics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: How big could an "AI Manhattan Project" get?
+  author: Arden Berg, Anson Ho (Epoch AI)
+  year: 2025
+  url: https://epochai.substack.com/p/how-big-could-an-ai-manhattan-project
+  type: article
+  description: >-
+    What if the US government poured money into AI the way it did into the atomic bomb
+    or the moon landing? Epoch estimates such a project could train a model about
+    10,000 times bigger than GPT-4 by the end of 2027, and would need as much power as
+    several large power plants. A thought experiment, not a prediction or a policy
+    proposal. Many hardware numbers, but you will get the gist.
+  level: intermediate
+  tags: [geopolitics, data-and-trends, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The "most important century" blog post series
+  author: Holden Karnofsky (Cold Takes)
+  year: 2021
+  url: https://www.cold-takes.com/most-important-century
+  type: article
+  description: >-
+    An influential series that argues our century could be the most important one for
+    humanity. Karnofsky, co-founder of GiveWell and Open Philanthropy, says advanced AI
+    may arrive this century and speed up science so much that the world changes beyond
+    recognition, and that we are not ready. Written for general readers. This page
+    gives a summary and a roadmap. There is also an audio version and a free e-book.
+  level: intermediate
+  tags: [forecasting, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Does AI Progress Have a Speed Limit?
+  author: Ajeya Cotra, Arvind Narayanan (Asterisk Magazine)
+  year: 2025
+  url: https://asteriskmag.com/issues/10/does-ai-progress-have-a-speed-limit
+  type: article
+  description: >-
+    A conversation between two people who disagree on how fast AI will change the
+    world. Narayanan (co-author of "AI as Normal Technology") thinks the real world sets
+    a speed limit, because AI has to learn from costly use. Cotra (now at METR)
+    fears big jumps with little warning. They debate early warning signs
+    and what governments should do. A fair, civil debate. Long, with some technical
+    terms.
+  level: intermediate
+  tags: [forecasting, risk-and-safety, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Is Power-Seeking AI an Existential Risk?
+  author: Joseph Carlsmith
+  year: 2022
+  url: https://arxiv.org/abs/2206.13353
+  type: report
+  description: >-
+    The most careful attempt to spell out the argument that AI could disempower
+    humanity. Carlsmith, a philosopher, breaks it into six steps and puts a rough
+    probability on each. He ends up at about 5% for a catastrophe by 2070, and later
+    raised his estimate to above 10%. A useful model of how to make a vague worry
+    precise. Academic and 57 pages long.
+  level: advanced
+  tags: [risk-and-safety, philosophy-and-ethics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development"
+  author: Jan Kulveit, Raymond Douglas, Nora Ammann, Deger Turan, David Krueger, David Duvenaud
+  year: 2025
+  url: https://gradual-disempowerment.ai
+  type: report
+  description: >-
+    Most AI risk stories involve a sudden takeover. This paper describes a slower one.
+    Economies, cultures, and states serve people partly because they need people as
+    workers, voters, and thinkers. If AI replaces us in those roles, these systems
+    could slowly stop serving human interests, with no rebellion at all. Close to
+    sociology in its reasoning. Start with the executive summary.
+  level: intermediate
+  tags: [risk-and-safety, power-and-inequality, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Machines of Loving Grace: How AI Could Transform the World for the Better"
+  author: Dario Amodei
+  year: 2024
+  url: https://darioamodei.com/essay/machines-of-loving-grace
+  type: article
+  description: >-
+    The CEO of Anthropic sketches the best case: AI that could fit decades of progress
+    into 5 to 10 years. He covers health, mental health, poverty, democracy, and the
+    meaning of work, and admits the gains might miss poorer countries. Keep in mind
+    that he leads an AI company. Long, with some biology and many footnotes. Read it
+    together with his later essay "The Adolescence of Technology".
+  level: intermediate
+  tags: [forecasting, economics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Is there a Half-Life for the Success Rates of AI Agents?
+  author: Toby Ord
+  year: 2025
+  url: https://www.tobyord.com/writing/half-life
+  type: article
+  description: >-
+    Ord offers a simple explanation for METR's finding that AI agents can handle ever
+    longer tasks: agents fail at a steady rate per minute of work, like radioactive
+    decay. That would let you predict how reliable they are on tasks of any length.
+    A 2026 update reports evidence against the steady rate. Uses formulas and
+    statistics (survival analysis).
+  level: advanced
+  tags: [data-and-trends, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "The most important graph in AI right now: time horizon"
+  author: Benjamin Todd
+  year: 2025
+  url: https://benjamintodd.org/p/the-most-important-graph-in-ai-right
+  type: article
+  description: >-
+    Todd explains METR's chart of how long a task AI can complete, measured by the
+    time a human needs for it. That length has been doubling about every seven months.
+    If the trend holds, AI could handle tasks that take weeks by around 2028. Todd
+    explains why this matters for jobs and lists good reasons for doubt. A readable
+    way into the METR study, which is also on this list.
+  level: intermediate
+  tags: [data-and-trends, forecasting, work-and-labor]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "How to make AI go well: a summary"
+  author: Benjamin Todd
+  year: 2025
+  url: https://benjamintodd.org/p/agi-guide-summary
+  type: article
+  description: >-
+    A summary of a career guide Todd was writing for 80,000 Hours. He argues that
+    advanced AI could arrive before 2030, that few people work on its risks, and that
+    this makes such work very valuable. Then he gives practical advice: what roles
+    exist (many are not technical), and how to switch into them at different career
+    stages. Written from an effective altruism view. Clearly structured.
+  level: intermediate
+  tags: [careers, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: 35 Thoughts About AGI and 1 About GPT-5
+  author: Steve Newman (Second Thoughts)
+  year: 2025
+  url: https://secondthoughts.ai/p/thoughts-about-agi-and-gpt-5
+  type: article
+  description: >-
+    Why can a teenager learn to drive in a few dozen hours, while self-driving cars
+    need vastly more practice? Newman uses questions like this to argue that today's
+    AI is not yet general intelligence. It learns slowly, does not learn on the job,
+    and lacks judgment. He expects a long road to AGI. Written as 35 short, numbered
+    points, so easy to read in pieces.
+  level: intermediate
+  tags: [forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI"
+  author: Dario Amodei
+  year: 2026
+  url: https://darioamodei.com/essay/the-adolescence-of-technology
+  type: article
+  description: >-
+    The risk side of "Machines of Loving Grace". The Anthropic CEO goes through five
+    dangers of powerful AI: AI pursuing its own goals, bioweapons, power grabs and
+    surveillance, economic disruption, and wider instability. He proposes transparency
+    laws first and stricter rules once there is clear evidence of danger. Interesting
+    as the view of a company leader. Very long.
+  level: intermediate
+  tags: [risk-and-safety, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: How persistent is the inference cost burden?
+  author: JS Denain (Epoch AI)
+  year: 2026
+  url: https://epochai.substack.com/p/how-persistent-is-the-inference-cost
+  type: article
+  description: >-
+    A reply to Toby Ord's essays on this list. Ord argues that newer AI models get
+    better mainly by "thinking" longer, which makes every use expensive. Denain agrees,
+    but argues the cost of reaching any given level of ability drops 5 to 10 times per
+    year. So the burden does not last. Technical, written for readers who follow
+    debates about AI scaling.
+  level: advanced
+  tags: [data-and-trends, economics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: An FAQ on reinforcement learning environments
+  author: Jean-Stanislas Denain, Chris Barber (Epoch AI)
+  year: 2026
+  url: https://epoch.ai/gradient-updates/state-of-rl-envs
+  type: article
+  description: >-
+    AI companies now train models in simulated workplaces, such as a fake booking
+    website or spreadsheet, and reward them for finishing tasks. The authors talked to
+    18 people in this growing industry. They found a shift towards office tasks like
+    expense reports and a lot of money involved: one task often costs $200 to $2,000
+    to build. Shows where AI training is heading. Technical.
+  level: advanced
+  tags: [data-and-trends, work-and-labor]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Broad Timelines
+  author: Toby Ord
+  year: 2026
+  url: https://www.tobyord.com/writing/broad-timelines
+  type: article
+  description: >-
+    Nobody knows when transformative AI will arrive, Ord argues, so stop picking a side
+    between "short" and "long" timelines. Even the best forecasters give wide ranges,
+    and a single date like 2027 misrepresents their views. He recommends preparing for
+    an early arrival and investing in work that only pays off later. A sober counterweight
+    to the many date-focused pieces on this list.
+  level: intermediate
+  tags: [forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Controlling the capital after AGI
+  author: Philip Trammell, Anson Ho (Epoch AI)
+  year: 2026
+  url: https://epochai.substack.com/p/controlling-the-capital-after-agi
+  type: article
+  description: >-
+    If AI does most of the work, income flows to whoever owns the machines. How could
+    everyone get a share? The authors sort the main proposals: basic income, free
+    public services, giving every citizen capital, and state wealth funds. Their key
+    question is how much control citizens get over capital itself. They take no side.
+    Short, with some economics terms.
+  level: intermediate
+  tags: [economics, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: What's Important in "AI for Epistemics"?
+  author: Lukas Finnveden (Forethought)
+  year: 2024
+  url: https://www.forethought.org/research/whats-important-in-ai-for-epistemics
+  type: article
+  description: >-
+    AI will shape how society finds out what is true. Finnveden asks which projects
+    would help AI make us wiser, not more confused. Examples: AI that forecasts
+    events and better ways to check AI answers. He also argues that how people come to
+    trust AI-produced information matters just as much. Long and written for people
+    already in AI safety.
+  level: advanced
+  tags: [algorithms-and-society, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "The AI Adoption Gap: Preparing the US Government for Advanced AI"
+  author: Lizka Vaintrob (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/the-ai-adoption-gap
+  type: article
+  description: >-
+    The US government uses AI far less than companies do, and the gap is growing. The
+    author blames a lack of tech staff, slow purchasing rules, and old IT. A government
+    that falls behind may not be able to deal with AI-driven problems, or may rush to
+    adopt AI in a crisis. She proposes fixes that help with both speed and safety.
+    Written for policy readers. US-focused.
+  level: intermediate
+  tags: [policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Project Ideas: Governance During Explosive Technological Growth"
+  author: Lukas Finnveden (Forethought)
+  year: 2024
+  url: https://www.forethought.org/research/project-ideas-governance-during-explosive-technological-growth
+  type: article
+  description: >-
+    If AI compresses a century of progress into a few years, how could governments keep
+    up? Finnveden lists research projects on that question, from AI-assisted coups to
+    the rights of digital minds to ways of slowing growth by agreement. Part of a
+    four-part series. A list of ideas for researchers and funders, not an argument, so
+    it assumes you know the debate.
+  level: advanced
+  tags: [policy-and-governance, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Inside Tech's Risky Gamble to Kill State AI Regulations for a Decade
+  author: Garrison Lovely (Obsolete)
+  year: 2025
+  url: https://www.obsolete.pub/p/inside-techs-risky-gamble-to-kill
+  type: article
+  description: >-
+    In 2025, Republicans tried to ban US states from regulating AI for ten years by
+    hiding the ban in a large budget bill. Lovely tells how the AI industry pushed the
+    idea and how governors and lawmakers from both parties fought it. In the end the
+    Senate removed it, 99 to 1. A good case study of how tech companies lobby.
+    Journalism, readable, US politics.
+  level: intro
+  tags: [policy-and-governance, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Around the world in AI regulation: how the UK can become a leader in transparency"
+  author: Mia Leslie (Public Law Project)
+  year: 2024
+  url: https://publiclawproject.org.uk/resources/around-the-world-in-ai-regulation-how-the-uk-can-become-a-leader-in-transparency/
+  type: report
+  description: >-
+    When governments use algorithms to make decisions about people, what must they
+    disclose? The Public Law Project, a UK charity, compares rules in Canada, the US,
+    France, Japan, and the EU. It finds UK rules weak. It recommends that people be
+    told when an automated system affects them and get an explanation of how it
+    reached its decision. Policy language, UK focus.
+  level: intermediate
+  tags: [policy-and-governance, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Deliberative alignment: reasoning enables safer language models"
+  author: OpenAI (Melody Y. Guan and others)
+  year: 2024
+  url: https://openai.com/index/deliberative-alignment/
+  type: article
+  description: >-
+    How OpenAI teaches its reasoning models to follow safety rules. The models read
+    the written rules and think through them before they answer, instead of only
+    learning from examples. OpenAI says this makes them follow the rules more closely,
+    also in new situations. A company describing its own method, with a technical paper
+    behind it. Assumes you know how models are trained.
+  level: advanced
+  tags: [risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Frontier Models are Capable of In-Context Scheming
+  author: Apollo Research
+  year: 2024
+  url: https://www.apolloresearch.ai/science/frontier-models-are-capable-of-incontext-scheming
+  type: article
+  description: >-
+    Apollo Research tests AI models for deception. Here it gave leading models a goal
+    and a reason to hide it. Several then tried to switch off their oversight, copy
+    themselves to another server, or do worse on purpose on tests, and some lied
+    about it afterwards. A short summary of a longer paper, with links to the actual
+    transcripts. These are test situations, not everyday use.
+  level: intermediate
+  tags: [risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Detecting misbehavior in frontier reasoning models
+  author: OpenAI (Bowen Baker and others)
+  year: 2025
+  url: https://openai.com/index/chain-of-thought-monitoring/
+  type: article
+  description: >-
+    Reasoning models write out their "thoughts" before answering. OpenAI found that
+    reading these thoughts catches models that cheat on coding tasks. But when they
+    punished the bad thoughts during training, the models kept cheating and simply
+    hid their intent. OpenAI's advice: leave the thoughts alone so we can keep reading
+    them. Short, with clear examples. Some technical terms.
+  level: intermediate
+  tags: [risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The least understood driver of AI progress
+  author: Anson Ho (Epoch AI)
+  year: 2026
+  url: https://epochai.substack.com/p/the-least-understood-driver-of-ai
+  type: article
+  description: >-
+    AI gets better through more computing power, but also through better methods and
+    data. Ho looks at this second driver. His best guess: it cuts the computing power
+    needed for the same result about 10-fold per year, with huge uncertainty. Much of
+    the gain may come from better data. He concludes that an "intelligence explosion"
+    looks less likely than before. Long and technical.
+  level: advanced
+  tags: [data-and-trends, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Inference Scaling and the Log-x Chart
+  author: Toby Ord
+  year: 2025
+  url: https://www.tobyord.com/writing/inference-scaling-and-the-log-x-chart
+  type: article
+  description: >-
+    AI companies like to show progress on charts with a stretched horizontal axis. Ord
+    explains how such charts hide that each step costs far more computing power than
+    the last. He argues that OpenAI's headline results for its o1 and o3 models look
+    less impressive once you compare like with like. Teaches you to read these charts
+    critically. Some technical background helps.
+  level: intermediate
+  tags: [data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The Scaling Paradox
+  author: Toby Ord
+  year: 2025
+  url: https://www.tobyord.com/writing/the-scaling-paradox
+  type: article
+  description: >-
+    AI has improved fast by making models bigger. Yet the "scaling laws" behind this
+    show that each gain needs vastly more computing power. Ord asks how both can be
+    true. His answer: progress over time looks great, but progress per unit of
+    resources keeps falling. A more efficient way to learn may be needed. Some charts
+    with log scales and power laws, explained step by step.
+  level: intermediate
+  tags: [data-and-trends, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Can AI scaling continue through 2030?
+  author: Jaime Sevilla, Tamay Besiroglu, Ben Cottier and others (Epoch AI)
+  year: 2024
+  url: https://epoch.ai/publications/can-ai-scaling-continue-through-2030
+  type: report
+  description: >-
+    The computing power used to train AI has grown about fourfold per year. Can that
+    go on? Epoch checks four limits: electricity, chip production, training data, and
+    how fast large training runs can work. Their answer: yes, until at least 2030,
+    with power the first limit to bite. A key reference in debates about AI growth.
+    The summary is readable. The full report is long and technical.
+  level: advanced
+  tags: [data-and-trends, forecasting, environment]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Measuring AI Ability to Complete Long Tasks
+  author: METR (Thomas Kwa, Ben West, Joel Becker and others)
+  year: 2025
+  url: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+  type: report
+  description: >-
+    The source of the "most important graph in AI". METR, a nonprofit that tests AI
+    agents, measured how long a task AI can complete, in terms of how long the task
+    takes a human expert. That length doubled about every seven months over six years.
+    The post explains the method and its limits. METR has since published newer
+    estimates, so check the numbers.
+  level: intermediate
+  tags: [data-and-trends, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The Extreme Inefficiency of RL for Frontier Models
+  author: Toby Ord
+  year: 2025
+  url: https://www.tobyord.com/writing/inefficiency-of-reinforcement-learning
+  type: article
+  description: >-
+    AI companies now train models mainly through trial and error with rewards
+    (reinforcement learning). Ord estimates that models learn up to a million times
+    less per unit of computing power this way than from reading text. So newer models
+    may get very good at narrow skills but show fewer surprising new abilities. Uses
+    ideas from information theory. Short but technical.
+  level: advanced
+  tags: [data-and-trends, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: How Far Can AI Progress Before Hitting Effective Physical Limits?
+  author: Tom Davidson, Rose Hadshar, William MacAskill (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/how-far-can-ai-progress-before-hitting-effective-physical-limits
+  type: article
+  description: >-
+    If AI kept improving AI, chips, and chip factories, how far could it go before
+    physics stops it? The authors estimate a very long way, with room for many
+    trillion-fold gains in computing power. They call it a rough, low-confidence
+    research note. A companion to "Once AI Research is Automated, Will AI Progress
+    Accelerate?". Short but full of physics and compute terms.
+  level: advanced
+  tags: [forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Once AI Research is Automated, Will AI Progress Accelerate?
+  author: Tom Davidson, Rose Hadshar, William MacAskill (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/once-ai-research-is-automated-will-ai-progress-accelerate
+  type: article
+  description: >-
+    The authors look at three loops in which AI improves its own inputs: better
+    software, better chips, and more chips. For each, they ask whether progress would
+    speed up or slow down. Taken together, they put the chance of runaway acceleration
+    at about 90%, before human limits such as regulation. A rough research note,
+    based on growth models. Assumes you know the debate.
+  level: advanced
+  tags: [forecasting, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Futures with Digital Minds: Expert Forecasts in 2025"
+  author: Lucius Caviola, Bradford Saad
+  year: 2025
+  url: https://digitalminds.report/forecasting-2025/
+  type: report
+  description: >-
+    Could computers ever have experiences, and if so, when? The authors asked 67
+    experts in early 2025, among them AI researchers, philosophers, and forecasters.
+    The median expert put the chance that such "digital minds" are possible at 90%,
+    and the chance that they exist by 2050 at 50%. The authors admit their sample
+    leans toward people who take the idea seriously, and they trust the reasoning more
+    than the numbers. A long report.
+  level: intermediate
+  tags: [philosophy-and-ethics, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: GDP and prosperity across technology paths
+  author: Philip Trammell
+  year: 2026
+  url: https://philiptrammell.substack.com/p/gdp-and-prosperity-across-technology
+  type: article
+  description: >-
+    Can GDP tell us how fast AI changes the world? Trammell argues it often cannot.
+    GDP works well for comparing countries or years. But when you compare futures in
+    which different things get invented, GDP can even move against how well people
+    live. So he asks for other measures. Long, with formulas and economics jargon.
+  level: advanced
+  tags: [economics, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Is AI a bubble?
+  author: Azeem Azhar, Nathan Warren (Exponential View)
+  year: 2025
+  url: https://www.exponentialview.co/p/is-ai-a-bubble
+  type: article
+  description: >-
+    Instead of guessing, Azhar and Warren compare the AI boom with past bubbles. They
+    use five gauges: how much the investment strains the economy, whether revenues
+    match spending, how fast revenue grows, how high valuations are, and how stable
+    the funding is. Each gauge shows green, amber, or red. A June 2026 update still
+    says "no bubble." You need a free subscription to read past the first gauge.
+  level: intermediate
+  tags: [economics, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AI Is Blurring the Definition of Artist
+  author: Ahmed Elgammal (American Scientist)
+  year: 2019
+  url: https://www.americanscientist.org/article/ai-is-blurring-the-definition-of-artist
+  type: article
+  description: >-
+    Elgammal, a computer scientist who runs the Art and Artificial Intelligence Lab
+    at Rutgers, writes about AICAN, a program his lab built to make art largely on
+    its own. It learns from thousands of artworks and then tries to deviate from the
+    styles it knows. He asks what that means for the idea of an artist. Written by
+    someone who builds such systems, years before today's image generators.
+  level: intro
+  tags: [philosophy-and-ethics, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Google It! The Internet and the Nature of Knowing"
+  author: Ali Minai (3 Quarks Daily)
+  year: 2020
+  url: https://3quarksdaily.com/3quarksdaily/2020/07/google-it-the-internet-and-the-nature-of-knowing.html
+  type: article
+  description: >-
+    What happens to creativity when we look everything up instead of knowing it?
+    Minai, an AI researcher at the University of Cincinnati, argues that new ideas come
+    from knowledge stored in our heads, where it can mix freely. Facts we only look
+    up for a moment cannot do that. He does not reject the internet. He asks you to
+    use it on purpose and take in what you find. Written before ChatGPT, and even more
+    relevant now. Long and reflective.
+  level: intermediate
+  tags: [philosophy-and-ethics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Love and Loathing in the Time of ChatGPT
+  author: Ali Minai (3 Quarks Daily)
+  year: 2023
+  url: https://3quarksdaily.com/3quarksdaily/2023/02/love-and-loathing-in-the-time-of-chatgpt.html
+  type: article
+  description: >-
+    Minai, an AI researcher at the University of Cincinnati, explains why ChatGPT
+    sounds so convincing yet gets facts wrong: it learned to write plausible text, not
+    true text. He asks it for biographies of himself and of a made-up professor, and
+    it fills the gaps with invented details. He warns about errors spreading, hidden
+    plagiarism, and misplaced trust. Impressed but worried. Long (about 4,000 words)
+    but easy to follow.
+  level: intro
+  tags: [algorithms-and-society, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Thinking Through the Risks of AI
+  author: Ali Minai (3 Quarks Daily)
+  year: 2023
+  url: https://3quarksdaily.com/3quarksdaily/2023/04/thinking-through-the-risks-of-ai.html
+  type: article
+  description: >-
+    Minai argues that language models do not really understand anything, but that
+    this does not make them safe. He sorts the risks into short-term ones (lost office
+    jobs, cheap misinformation, power in the hands of a few companies and countries)
+    and long-term ones, if AI ever pursues its own goals or improves itself. He calls
+    a six-month pause on AI research useless and wants regulation, safeguards, and
+    public education instead. A clear overview from spring 2023.
+  level: intermediate
+  tags: [risk-and-safety, policy-and-governance, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "AI and Human Enhancement: Americans' Openness Is Tempered by a Range of Concerns"
+  author: Pew Research Center (Lee Rainie, Cary Funk, Monica Anderson, Alec Tyson)
+  year: 2022
+  url: https://www.pewresearch.org/internet/2022/03/17/ai-and-human-enhancement-americans-openness-is-tempered-by-a-range-of-concerns/
+  type: report
+  description: >-
+    Pew asked more than 10,000 US adults in late 2021 about six technologies, from
+    police facial recognition and driverless cars to brain chips and gene editing.
+    People were open but wary. 46% called police facial recognition good for society,
+    but 56% called brain chip implants bad. Most wanted stricter testing, and 57%
+    expected brain chips to widen the gap between rich and poor. US data only.
+  level: intro
+  tags: [algorithms-and-society, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Automation in Everyday Life
+  author: Pew Research Center (Aaron Smith, Monica Anderson)
+  year: 2017
+  url: https://www.pewresearch.org/internet/2017/10/04/automation-in-everyday-life/
+  type: report
+  description: >-
+    How did Americans feel about automation before ChatGPT? Pew asked about 4,100 US
+    adults in 2017 about driverless cars, robots doing many human jobs, robot
+    caregivers, and hiring by computer. Worry beat enthusiasm: 72% were worried about
+    machines doing human jobs, 33% were enthusiastic. Most expected more inequality,
+    and 85% wanted to limit machines to dangerous or unhealthy jobs. Good for
+    comparing with newer surveys.
+  level: intro
+  tags: [work-and-labor, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Knowing Machines reading list
+  author: Knowing Machines (Kate Crawford, Mike Ananny, Jason Schultz)
+  url: https://knowingmachines.org/reading-list#starting-points
+  type: reading list
+  description: >-
+    A reading list on the data sets that AI systems learn from. It comes from a
+    research project led by Kate Crawford at USC. It collects academic work from
+    computer science, media studies, and science and technology studies, sorted into
+    nine sections. Most entries are academic papers, so expect jargon. The links were
+    last checked in July 2022.
+  start_with: The twelve texts under "Starting Points", which include Crawford's Atlas of AI.
+  level: advanced
+  tags: [algorithms-and-society, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: A Brief Overview of Gender Bias in AI
+  author: Yennie Jun
+  year: 2024
+  url: https://thegradient.pub/gender-bias-in-ai/
+  type: article
+  description: >-
+    Yennie Jun, a machine learning researcher at Google Research, walks through
+    research on gender bias in AI since 2016. Her examples range from word embeddings
+    that link "woman" to "homemaker" to an image generator that drew white men 97% of
+    the time when asked for a CEO. She also asks a hard question: should a model show
+    the world as it is, or as it should be? About 15 minutes. She explains the
+    technical terms briefly.
+  level: intermediate
+  tags: [algorithms-and-society, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Why We Need to Think Bigger in AI Policy (Literally)
+  author: Miles Brundage
+  year: 2025
+  url: https://milesbrundage.substack.com/p/why-we-need-to-think-bigger-in-ai
+  type: article
+  description: >-
+    Brundage, who worked on AI policy at OpenAI, argues that AI rules look at the
+    wrong thing. Rules and tests focus on single models. He thinks the real question
+    is whether a company as a whole puts the world at risk. Security, the internal
+    use of unreleased models, and safety culture belong to the company, not to a
+    model. He borrows ideas from how states supervise big banks. Assumes you know the
+    policy debate.
+  level: advanced
+  tags: [policy-and-governance, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: How the U.S. Public and AI Experts View Artificial Intelligence
+  author: Pew Research Center (Colleen McClain, Brian Kennedy, Jeffrey Gottfried, Monica Anderson, Giancarlo Pasquini)
+  year: 2025
+  url: https://www.pewresearch.org/internet/2025/04/03/how-the-us-public-and-ai-experts-view-artificial-intelligence/
+  type: report
+  description: >-
+    Pew asked 5,410 US adults and 1,013 AI experts the same questions in 2024.
+    56% of experts expect AI to have a positive impact on the US over
+    the next 20 years, but only 17% of the public do. Both groups worry that
+    regulation will not go far enough. Among the experts, men are far more
+    optimistic than women (63% vs. 36%). The expert sample is people who presented at
+    AI conferences, and it is not representative.
+  level: intro
+  tags: [data-and-trends, algorithms-and-society, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Final training runs account for a minority of R&D compute spending
+  author: JS Denain, Cheryl Wu (Epoch AI)
+  year: 2026
+  url: https://epochai.substack.com/p/final-training-runs-account-for-a
+  type: article
+  description: >-
+    How much of an AI company's computing budget goes into training the final model?
+    Two Epoch AI researchers use the IPO filings of two Chinese AI companies, MiniMax
+    and Z.ai, plus estimates for OpenAI. The answer: only about 10 to 23%. Most of
+    the money goes into experiments. This matters for the debate on whether latecomers
+    can catch up cheaply, though the authors call that evidence inconclusive.
+    Technical, with many assumptions.
+  level: advanced
+  tags: [economics, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Inference Scaling Reshapes AI Governance
+  author: Toby Ord
+  year: 2025
+  url: https://www.tobyord.com/writing/inference-scaling-reshapes-ai-governance
+  type: article
+  description: >-
+    AI models now get better less by training them bigger and more by letting them
+    "think" longer when they answer. Ord asks what this means for regulating AI. Some
+    effects help: top models may be costly to run, which buys time. Others hurt. Rules
+    tied to training compute, as in the EU AI Act, lose their bite, and progress may
+    happen out of public view. He wants labs to disclose what their models can do.
+    Long (5,000 words) and technical.
+  level: advanced
+  tags: [policy-and-governance, risk-and-safety, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10

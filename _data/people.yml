@@ -108,3 +108,99 @@
   tags: [work-and-labor, forecasting, careers]
   added: 2026-12-09
   checked: 2026-12-09
+
+- title: Planned Obsolescence
+  author: Ajeya Cotra, Kelsey Piper
+  url: https://www.planned-obsolescence.org
+  type: newsletter
+  description: >-
+    A blog started in 2023 by Ajeya Cotra, who funded AI alignment research at
+    Open Philanthropy, and Kelsey Piper, a journalist then at Vox. It is about a
+    future in which AI systems make most important decisions in the economy and
+    society. The authors take the risks of that transition seriously, including AI
+    takeover and extreme concentration of wealth. Most posts are written for readers
+    who already follow AI debates.
+  start_with: The launch post "What we're doing here"
+  level: intermediate
+  tags: [risk-and-safety, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Andrej Karpathy
+  url: https://www.youtube.com/@AndrejKarpathy
+  type: person
+  description: >-
+    A founding member of OpenAI (2015) and head of AI at Tesla from 2017 to 2022. He
+    now runs Eureka Labs, which builds an AI-native school. On his YouTube channel he
+    explains how language models work, from general-audience introductions to coding
+    courses. One of the clearest teachers in the field. He writes as a builder, not
+    as a critic of the industry.
+  start_with: The video "Deep Dive into LLMs like ChatGPT"
+  level: intermediate
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Karen Hao
+  url: https://karendhao.com/clips
+  type: person
+  description: >-
+    A journalist who writes about AI and its effects on society, for outlets such as
+    MIT Technology Review, The Atlantic, and The Wall Street Journal. This page
+    collects her articles, explainers, and graphics on OpenAI, AI's environmental
+    costs, content moderators, and bias. Her book "Empire of AI" (2025) tells the story
+    of Sam Altman's OpenAI and won the National Book Critics Circle Award. Critical of
+    big tech, and very well reported.
+  start_with: The explainers and graphics on what AI and machine learning are
+  level: intro
+  tags: [power-and-inequality, algorithms-and-society, environment]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: METR (Model Evaluation & Threat Research)
+  url: https://metr.org
+  type: research group
+  description: >-
+    A nonprofit that tests the most advanced AI systems. It measures what AI agents
+    can do on their own and asks whether their makers could lose control of them.
+    AI companies such as OpenAI and Anthropic give METR access to their models for
+    these tests. Its "time horizon" measure, the length of tasks AI can complete, often
+    comes up in debates about AI progress. The reports are technical, but each has a
+    short summary.
+  start_with: '"Measuring AI Ability to Complete Long Software Tasks" (2025), also on this list.'
+  level: intermediate
+  tags: [risk-and-safety, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Data Provenance Initiative
+  url: https://www.dataprovenance.org
+  type: research group
+  description: >-
+    Researchers, led by Shayne Longpre at MIT, who trace where AI training data comes
+    from and what rules apply to it. Their first audit checked more than 1,800 data
+    sets and found licenses often missing or wrong. Their study "Consent in Crisis"
+    shows how fast websites started blocking AI crawlers from 2023 on. Their Data
+    Provenance Explorer lets you search the data sets. Go here if you write about
+    copyright, consent, or who owns the data behind AI.
+  start_with: '"Consent in Crisis: The Rapid Decline of the AI Data Commons" (2024).'
+  level: intermediate
+  tags: [algorithms-and-society, policy-and-governance, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The Gradient
+  url: https://thegradient.pub
+  type: magazine
+  description: >-
+    An online magazine about AI. Students and researchers at the Stanford AI Lab
+    founded it in 2017. Today volunteers, mostly engineers, researchers, and PhD
+    students, run it. It publishes long essays by researchers, from overviews of a
+    research area to opinion pieces on ethics and where AI is heading. Some pieces
+    are technical. New essays now appear only a few times a year. There is also a
+    podcast.
+  start_with: "A Brief Overview of Gender Bias in AI (see Articles)"
+  level: intermediate
+  tags: [algorithms-and-society, philosophy-and-ethics]
+  added: 2026-12-10
+  checked: 2026-12-10

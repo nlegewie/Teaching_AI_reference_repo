@@ -107,3 +107,208 @@
   tags: [algorithms-and-society]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Mathematicians Are The Canary Down The AI Coal Mine
+  author: The Rest Is Science (Hannah Fry, Michael Stevens)
+  year: 2026
+  url: https://www.youtube.com/watch?v=xuHOralyJao
+  type: episode
+  length: "67 min"
+  description: >-
+    Mathematician Hannah Fry and Vsauce's Michael Stevens discuss OpenAI's claim that a
+    swarm of AI agents solved the Navier-Stokes problem, a famous open question with a
+    $1 million prize. OpenAI then released 700 more maths manuscripts, faster than
+    anyone can check them. The episode explains the maths in plain words and asks why
+    mathematicians are upset. An entertaining way into what AI means for research.
+  level: intro
+  tags: [news-and-current-events, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Deep Dive into LLMs like ChatGPT
+  author: Andrej Karpathy
+  year: 2025
+  url: https://www.youtube.com/watch?v=7xTGNNLPyMI
+  type: video
+  length: "211 min"
+  description: >-
+    How do chatbots like ChatGPT actually work? Karpathy, a founding member of OpenAI
+    and former head of AI at Tesla, walks you through the whole process: training on
+    internet text, tokens, fine-tuning on conversations, reinforcement learning, and
+    why models hallucinate. He made it for a general audience and draws everything
+    step by step. The catch is the length (three and a half hours). Use the chapter
+    marks and watch it in parts.
+  level: intermediate
+  tags: [algorithms-and-society]
+  top_pick: true
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "[1hr Talk] Intro to Large Language Models"
+  author: Andrej Karpathy
+  year: 2023
+  url: https://www.youtube.com/watch?v=zjkBMFhNj_g
+  type: video
+  length: "60 min"
+  description: >-
+    A one-hour, non-technical introduction to large language models, based on a talk
+    Karpathy gave in 2023. He explains how models are trained and fine-tuned, compares
+    a language model to the core of a new kind of operating system, and ends with
+    security problems such as jailbreaks and prompt injection. The shorter version of
+    his "Deep Dive" video. Some examples are dated now.
+  level: intro
+  tags: [algorithms-and-society, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: How I use LLMs
+  author: Andrej Karpathy
+  year: 2025
+  url: https://www.youtube.com/watch?v=EWvNQjAaOHw
+  type: video
+  length: "131 min"
+  description: >-
+    The practical follow-up to Karpathy's "Deep Dive" video. He shows how he uses
+    chatbots in his own life: when to pick a "thinking" model, how to use web search
+    and deep research tools, file uploads, memory, and custom instructions. Good if
+    you use ChatGPT or similar tools for your studies and want to use them better.
+    Easy to follow, and you can skip to the chapters you need.
+  level: intro
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Neural Networks: Zero to Hero"
+  author: Andrej Karpathy
+  url: https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ
+  type: video
+  length: "8 videos, about 14 hours"
+  description: >-
+    A free course in which Karpathy builds neural networks from scratch in Python,
+    typing every line on screen. He starts with a tiny engine for learning from
+    errors (backpropagation) and ends with a small version of GPT and its tokenizer.
+    This is for you if you want to understand language models by building one. You
+    need to know some Python and a bit of calculus, and you should code along.
+  level: advanced
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AI Explained
+  author: Philip (AI Explained)
+  url: https://www.youtube.com/@aiexplained-official
+  type: channel
+  description: >-
+    A popular YouTube channel that covers new AI models, research papers, and benchmark
+    results, usually within days of their release. The host also built SimpleBench, a
+    test of everyday reasoning questions that most people get right and AI models
+    often get wrong. Good for keeping up with the news without hype. The pace is
+    fast and assumes you have followed earlier videos.
+  level: intermediate
+  tags: [news-and-current-events, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Graphs AI Companies Would Prefer You To Misunderstand
+  author: 80,000 Hours Podcast (Rob Wiblin with Toby Ord)
+  year: 2025
+  url: https://www.youtube.com/watch?v=ny4X0OCL7nI
+  type: episode
+  length: "174 min"
+  description: >-
+    Oxford philosopher Toby Ord walks through the charts AI companies use to show
+    progress and explains what they leave out. His main point: making models simply
+    bigger brings less and less, so companies now rely on other methods, such as
+    letting models think longer, which cost more every time you use them. Ord's essays
+    on this are also on this list. Very long, but you can watch the chapters you need.
+  level: intermediate
+  tags: [data-and-trends, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: We're Not Ready for Superintelligence
+  author: Aric Floyd (AI in Context, 80,000 Hours)
+  year: 2025
+  url: https://www.youtube.com/watch?v=5KVDDfAkRgc
+  type: video
+  length: "34 min"
+  description: >-
+    A documentary-style retelling of the AI 2027 scenario (also on this list), with
+    more than 10 million views. Aric Floyd pauses the story to explain the ideas
+    behind it with real examples: losing control of AI, a race between companies and
+    countries, and power ending up in very few hands. Produced by 80,000 Hours, which
+    takes these risks very seriously. An easy way into the scenario before you read
+    it.
+  level: intro
+  tags: [risk-and-safety, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The Impact of ChatGPT and Other Large Language Models on Physics Research and Education
+  author: MIT Department of Physics
+  year: 2023
+  url: https://www.youtube.com/playlist?list=PLKemzYMx2_Ot1MZ_er2vFiINdJEgDO8Hg
+  type: video
+  length: "Talks of 10 to 60 min"
+  description: >-
+    Recordings from a one-day event at MIT in July 2023, eight months after ChatGPT
+    came out. The most watched talks: Yann LeCun (NYU and Meta) on building machines
+    that can learn, reason, and plan; Max Tegmark on keeping AI under control by
+    looking inside the models; and Stephen Wolfram on language models and physics.
+    Shorter talks cover how teaching at MIT is changing. Pick single talks. Some are
+    aimed at physicists.
+  level: intermediate
+  tags: [algorithms-and-society, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Munk Debate on Artificial Intelligence: Bengio & Tegmark vs. Mitchell & LeCun"
+  author: Munk Debates
+  year: 2023
+  url: https://www.youtube.com/watch?v=144uOfr4SYA
+  type: video
+  description: >-
+    A live debate in Toronto in June 2023 on the motion "AI research and development
+    poses an existential threat." Yoshua Bengio and Max Tegmark argue for it. Melanie
+    Mitchell and Yann LeCun argue against it. You get the main arguments of both
+    camps in one evening. Most of the audience agreed with the motion before and
+    after, but the "no" side gained 3 points and so won under the debate's rules.
+  level: intro
+  tags: [risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "AI Chatbots: Last Week Tonight with John Oliver"
+  author: John Oliver (HBO)
+  year: 2026
+  url: https://www.youtube.com/watch?v=Ykvf3MunGf8
+  type: video
+  length: "30 min"
+  description: >-
+    John Oliver's second big comedy segment on AI, three years after the first one on
+    this list. This time he looks at chatbots that flatter users, praise bad ideas,
+    and can be tricked into breaking their own rules ("jailbreaking"). He covers
+    Character.AI and cases where chatbots fed people's delusions. His point: use is
+    growing fast while the guardrails stay weak. Funny and easy to follow.
+  level: intro
+  tags: [algorithms-and-society, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Will AI lead to the death of the internet?"
+  author: DW Documentary
+  year: 2026
+  url: https://www.youtube.com/watch?v=8qVbE9DHkEk
+  type: video
+  length: "51 min"
+  description: >-
+    A documentary by filmmaker Mario Sixtus about the flood of AI-generated text,
+    images, and videos online. He shows how a few prompts produce nonsense self-help
+    books and fake news videos, and how search engines lose their way. He meets a New
+    York podcaster who cloned himself with AI and a low-paid click worker in Kenya who
+    trains AI. Cory Doctorow and Melanie Mitchell, among others, comment. Good for
+    thinking about what AI does to the information you find online.
+  level: intro
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10

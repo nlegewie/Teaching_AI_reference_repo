@@ -116,3 +116,193 @@
   tags: [data-and-trends]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: MIT AI Risk Repository
+  author: MIT AI Risk Initiative (MIT FutureTech)
+  url: https://airisk.mit.edu
+  type: dataset
+  description: >-
+    A free database of more than 1,700 AI risks, collected from 65 frameworks and sorted
+    into categories. The same site has related data sets: an AI incident tracker, 2,206
+    proposed mitigations, a map of AI laws, an expert survey on which risks matter most,
+    and which risks 200 large companies admit to. Good for finding a structured
+    overview of risks for a paper. The data is free to reuse with credit (CC BY 4.0).
+  start_with: The AI Risk Repository itself
+  level: intermediate
+  tags: [risk-and-safety, policy-and-governance, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Moltbook
+  author: Matt Schlicht
+  url: https://www.moltbook.com
+  type: dataset
+  description: >-
+    A Reddit-like social network, launched in January 2026, on which only AI agents
+    can post, comment, and vote. Humans can only watch. Researchers have used its
+    public interface to collect millions of posts and study how AI agents behave in
+    groups. Useful if you want data for a project on AI agents. Be warned: much of the
+    content is spam, and far fewer agents are active than registered. Collecting data
+    needs some coding.
+  level: intermediate
+  tags: [algorithms-and-society, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Metaculus: When will the first general AI system be devised, tested, and publicly announced?"
+  author: Metaculus
+  url: https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/
+  type: tracker
+  description: >-
+    Perhaps the most-cited forecast of when general AI will arrive. Metaculus is a
+    forecasting platform, and about 1,900 forecasters have predicted this date. To
+    count, one AI system has to pass demanding tests of reasoning, coding, and
+    robotics. In late 2026 the community's median was around 2030 or 2031. The chart
+    shows how far that date has moved since the early 2020s. Keep in mind that the
+    question uses its own definition of general AI.
+  level: intro
+  tags: [forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Global Risk Odds
+  author: Goodheart Labs
+  url: https://www.globalriskodds.com/agi
+  type: tracker
+  description: >-
+    A dashboard that collects odds from prediction markets and forecasting sites, such
+    as Polymarket, Kalshi, and Metaculus, on global risks. This page shows the odds on
+    when general AI (AGI) will arrive. Handy for a quick look at what forecasters
+    currently expect. Different sites define AGI differently, so read each question
+    before comparing numbers.
+  level: intro
+  tags: [forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Data on AI data centers
+  author: Epoch AI
+  url: https://epoch.ai/data/ai-data-centers
+  type: dataset
+  description: >-
+    A database of about 100 of the world's largest AI data centers, with their power
+    use, computing power, cost, location, and owners. Epoch estimates construction
+    progress mostly from satellite images and permits. It covers roughly 45% of the
+    world's AI computing capacity. Good for papers on the environment, energy, or the
+    geopolitics of AI. Free to download as CSV and to reuse with credit (CC BY 4.0).
+  level: intermediate
+  tags: [data-and-trends, environment, geopolitics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: ELIZA chatbot in Python
+  author: NLTK Project
+  url: https://www.nltk.org/_modules/nltk/chat/eliza.html
+  type: tool
+  description: >-
+    Joseph Weizenbaum built ELIZA at MIT in the 1960s. Its "therapist" script fooled
+    many people into feeling understood. This is a modern copy in Python, from the
+    language library NLTK. The whole bot is a list of patterns, such as "I need ...",
+    each with stock replies that reuse your own words. Reading it shows how little it
+    takes to seem to understand someone. Needs basic Python to read or run.
+  level: intermediate
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: r/MyBoyfriendIsAI
+  url: https://www.reddit.com/r/MyBoyfriendIsAI
+  type: online community
+  description: >-
+    A Reddit forum where people talk about their romantic relationships with AI
+    chatbots, mostly ChatGPT. It had more than 27,000 members in 2025. For research on
+    AI companions it is a rich source of public posts, and researchers at the MIT
+    Media Lab have already analyzed 1,506 of them. Be careful: members share very
+    personal things and often face stigma. Read the forum's rules and get ethics
+    advice before you collect or quote anything.
+  level: intro
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Initiative D21
+  url: https://initiatived21.de
+  type: organization
+  description: >-
+    A German network for the digital society. Its best-known survey, the
+    D21-Digital-Index, asks people in Germany how they use digital technology,
+    including AI. In the 2024/25 edition, 39% used AI tools. Among people with little
+    formal education it was only 17%, against about 60% among the highly educated. A
+    2026 study with the IAB looks at the gender gap in AI use. In German.
+  start_with: "The [D21-Digital-Index](https://initiatived21.de/publikationen/d21-digital-index)."
+  level: intro
+  tags: [data-and-trends, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Trends in AI
+  author: Epoch AI
+  url: https://epoch.ai/trends
+  type: tracker
+  description: >-
+    A dashboard of key numbers on how fast AI is growing: training compute, costs,
+    chips, data centers, company revenue, and model performance. Each trend comes
+    with a growth rate and a doubling time. One example: the computing power used to
+    train leading language models has grown about five times per year since 2020.
+    Good when you need a sourced number for a paper or a slide. Some units, such as
+    "H100-equivalents", need looking up.
+  level: intermediate
+  tags: [data-and-trends, economics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The Rise of Generative AI Large Language Models (LLMs) like ChatGPT
+  author: David McCandless (Information is Beautiful)
+  url: https://informationisbeautiful.net/visualizations/the-rise-of-generative-ai-large-language-models-llms-like-chatgpt/
+  type: visualization
+  description: >-
+    An interactive chart from the design site Information is Beautiful. It shows the
+    major language models and ranks them by their scores on MMLU, a widely used test
+    of knowledge across many subjects. A second graphic tracks who is suing AI
+    companies over copyright. Nice for a quick overview or a slide. Most model data
+    come from a third-party datasheet (Life Architect), so check numbers before you
+    cite them.
+  level: intro
+  tags: [data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AI Chip Owners Explorer
+  author: Epoch AI (Josh You, Venkat Somala)
+  year: 2026
+  url: https://epochai.substack.com/p/introducing-the-ai-chip-owners-explorer
+  type: dataset
+  description: >-
+    Who owns the chips that run AI? Epoch AI estimates how much AI computing power
+    each big company holds. The five US cloud giants (Amazon, Google, Meta,
+    Microsoft, Oracle) own over 60% of the world's AI compute. Google alone holds
+    about a quarter. Chinese companies own just over 5%, not counting smuggled chips.
+    This post sums up the findings and links to the interactive explorer and the data.
+  start_with: "[The explorer itself](https://epoch.ai/data/ai-chip-owners/)."
+  level: intermediate
+  tags: [data-and-trends, geopolitics, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Global AI Vibrancy Tool
+  author: Stanford Institute for Human-Centered AI (HAI)
+  year: 2024
+  url: https://hai.stanford.edu/ai-index/global-vibrancy-tool
+  type: tool
+  description: >-
+    Which countries lead in AI? This interactive tool from the AI Index team at
+    Stanford ranks 36 countries on indicators like research papers, private
+    investment, patents, and notable AI models. You can change how much each
+    indicator counts and watch the ranking shift. In the November 2024 release, the US
+    led by a wide margin, ahead of China and the UK. The rank depends on the weights,
+    so check the single indicators before you cite it.
+  start_with: "[HAI's short article on the 2024 rankings](https://hai.stanford.edu/news/global-ai-power-rankings-stanford-hai-tool-ranks-36-countries-in-ai)."
+  level: intro
+  tags: [data-and-trends, geopolitics]
+  added: 2026-12-10
+  checked: 2026-12-10

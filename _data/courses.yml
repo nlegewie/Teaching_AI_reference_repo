@@ -1,0 +1,62 @@
+# Courses
+# One entry per online course.
+# Copy an entry from people.yml or books.yml as a template. See CONTRIBUTING.md.
+- title: The Future of AI
+  author: BlueDot Impact
+  url: https://bluedot.org/courses/future-of-ai
+  type: course
+  length: "90 min"
+  description: >-
+    A free, self-paced online course for complete beginners. In about 90 minutes of
+    readings and reflection questions, it covers what AI can do today, where it may
+    be heading, and what that means for society. BlueDot Impact trains people to
+    work on AI safety, so the course takes AI risks seriously. You get a certificate
+    at the end.
+  level: intro
+  tags: [risk-and-safety, forecasting]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Ethics of Artificial Intelligence
+  author: Viola Schiaffonati (Politecnico di Milano)
+  url: https://www.coursera.org/learn/ethics-of-artificial-intelligence
+  type: course
+  length: "4 hours"
+  description: >-
+    A short beginner course on Coursera from the Politecnico di Milano. Four modules
+    cover responsibility, ethical frameworks with case studies, current problems, and
+    trust in AI. You can enroll for free, but the certificate costs money.
+  level: intro
+  tags: [philosophy-and-ethics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AI & Law
+  author: Lund University
+  url: https://www.coursera.org/learn/ai-law
+  type: course
+  length: "about 16 hours"
+  description: >-
+    A beginner course on Coursera from Lund University in Sweden, taught by a team of
+    ten instructors. It covers how public authorities and companies use AI in legal
+    work, and the challenges this raises, including the EU AI Act. Four modules, no
+    prior knowledge needed. The certificate costs money.
+  level: intro
+  tags: [policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: The Economics of AI
+  author: Anton Korinek (University of Virginia)
+  url: https://www.coursera.org/learn/economics-of-ai
+  type: course
+  length: "about 30 hours"
+  description: >-
+    An economics course on Coursera. Six modules cover technological progress,
+    economic growth, labor markets and inequality, and economic policy. The last one
+    asks what AI that transforms the whole economy would mean. Coursera lists it as
+    advanced, and it works with economic models. The certificate costs money.
+  level: advanced
+  tags: [economics, work-and-labor, power-and-inequality]
+  added: 2026-12-10
+  checked: 2026-12-10

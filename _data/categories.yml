@@ -23,3 +23,7 @@
   data: articles
   url: /articles/
   blurb: Essays, reports, and scenarios you can read in one sitting or a few.
+- name: Courses
+  data: courses
+  url: /courses/
+  blurb: Online courses you can take at your own pace.
