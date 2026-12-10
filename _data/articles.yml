@@ -1,0 +1,57 @@
+# Articles
+# One entry per essay, paper, report, or scenario.
+# Copy an entry from people.yml or books.yml as a template. See CONTRIBUTING.md.
+- title: AI 2027
+  author: Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean
+  year: 2025
+  url: https://ai-2027.com
+  type: article
+  description: >-
+    A detailed scenario of how AI could overtake humans within a few years, told step
+    by step like a story. It comes with two endings: a race between the US and China
+    that ends badly, and a slowdown. The authors call it their best guess, not a
+    policy proposal, and have since pushed their own estimates back by a few years.
+    Many researchers think it is far too fast. Long, but there is a summary and an
+    audio version.
+  start_with: The summary page on the website
+  level: intermediate
+  tags: [forecasting, risk-and-safety, geopolitics]
+  top_pick: true
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "AI 2040: Plan A"
+  author: Thomas Larsen, Romeo Dean, Brendan Halstead, Eli Lifland, Ryan Greenblatt, Daniel Kokotajlo
+  year: 2026
+  url: https://ai-2040.com
+  type: article
+  description: >-
+    The follow-up to AI 2027, and this time a recommendation, not a prediction. In
+    2029 the US and China agree on a verified deal to stop racing. AI grows to the
+    level of top human experts, progress pauses in 2035, and superintelligence only
+    arrives in 2040. The authors compare this "Plan A" with riskier alternatives and
+    add a list of smaller policy steps. Long and policy-heavy; start with the summary.
+  start_with: The summary page on the website
+  level: advanced
+  tags: [policy-and-governance, geopolitics, risk-and-safety]
+  top_pick: true
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Preparing for the Intelligence Explosion
+  author: William MacAskill, Fin Moorhouse (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/preparing-for-the-intelligence-explosion
+  type: article
+  description: >-
+    Philosopher Will MacAskill and Fin Moorhouse argue that AI could squeeze a
+    century of technological progress into a decade. That would bring many "grand
+    challenges" at once, not just AI takeover: power grabs, new weapons, the rights
+    of digital minds, and threats to how we know what is true. Their point: we need
+    to prepare for these now. A long research paper; the abstract and the
+    two-hour audio interview with MacAskill on the same page are easier ways in.
+  level: advanced
+  tags: [risk-and-safety, forecasting, philosophy-and-ethics, power-and-inequality]
+  top_pick: true
+  added: 2026-12-10
+  checked: 2026-12-10

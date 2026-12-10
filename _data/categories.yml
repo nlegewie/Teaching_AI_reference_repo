@@ -19,3 +19,7 @@
   data: tools
   url: /tools/
   blurb: Trackers, rankings, and data sets for checking facts and trends.
+- name: Articles
+  data: articles
+  url: /articles/
+  blurb: Essays, reports, and scenarios you can read in one sitting or a few.
