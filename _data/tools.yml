@@ -34,3 +34,85 @@
   tags: [data-and-trends, economics, policy-and-governance]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Meinungsmonitor Künstliche Intelligenz (MeMo:KI)
+  author: Frank Marcinkowski, Marco Lünich and team, Heinrich Heine University Düsseldorf
+  url: https://www.sozwiss.hhu.de/meinungsmonitor-kuenstliche-intelligenz
+  type: dataset
+  description: >-
+    A long-running survey project on what people in Germany think about AI. Every six
+    months, about 1,600 people answer a representative survey, so you can follow how
+    opinions change over time. The current round focuses on AI at work and is funded by
+    the Federal Ministry of Labour and Social Affairs (BMAS). The team publishes short
+    reports, a dashboard, and factsheets on topics like ChatGPT, media coverage, and
+    recommender systems. Handy if you need German numbers on public opinion. The site
+    is in German, but many reports and factsheets also come in English.
+  level: intro
+  tags: [data-and-trends, work-and-labor]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: UK AI Watch
+  author: Alan W. Brown, University of Exeter
+  url: https://futureofai.uk/uk-ai-watch.html
+  type: tracker
+  description: >-
+    A quarterly scorecard of how well the UK government is putting AI to work in the
+    state. Alan W. Brown, a professor of digital economy, wrote the book "Making AI Work
+    for Britain" (2026, free to download). Here he rates its 25 policy recommendations
+    green, amber, or red. Keep in mind that he grades the government against his own
+    proposals. A companion timeline lists UK AI policy events since 2023. Expect
+    policy jargon (procurement, sovereignty) and a UK focus.
+  level: intermediate
+  tags: [policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Pew Research Center on artificial intelligence
+  author: Pew Research Center
+  url: https://www.pewresearch.org/topic/internet-technology/emerging-technology/artificial-intelligence/
+  type: dataset
+  description: >-
+    Pew is a US "fact tank" that runs large surveys and takes no policy positions.
+    This page collects its work on AI: short reads and longer reports on how Americans
+    use chatbots, how they feel about AI in health care, jobs, news, and elections, and
+    what they think of data centers. Most of it is about the US, but some studies
+    compare dozens of countries. Clear charts and plain language. Survey data can be
+    downloaded later with a free account.
+  level: intro
+  tags: [data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Epoch AI Data on AI
+  author: Epoch AI
+  url: https://epoch.ai/data
+  type: dataset
+  description: >-
+    Epoch AI's data hub, with about 17 data sets you can explore in interactive charts
+    or download for free (CSV, Excel, ZIP). Topics include over 3,700 AI models and
+    their training costs, AI companies' revenue and funding, data centers, who owns the
+    world's AI chips, benchmark results, and how people use ChatGPT. You may use the
+    data in your own work if you credit the source. Expect technical terms like
+    "training compute" and "FLOP".
+  start_with: The "AI models" explorer
+  level: intermediate
+  tags: [data-and-trends, economics, geopolitics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Our World in Data on artificial intelligence
+  author: Our World in Data (Edouard Mathieu, Charlie Giattino, Veronika Samborska, Max Roser)
+  url: https://ourworldindata.org/artificial-intelligence
+  type: dataset
+  description: >-
+    The AI page of Our World in Data, a free data website run by Oxford researchers
+    and a nonprofit. It has about 47 charts on topics like how
+    much computing power goes into AI models, data center electricity use, AI job
+    postings, and public opinion, plus a few short articles. The data comes from
+    sources like Epoch AI, the AI Index, and the International Energy Agency. Charts
+    are easy to read and reuse, and the data is available as CSV.
+  level: intro
+  tags: [data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10

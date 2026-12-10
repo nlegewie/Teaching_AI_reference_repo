@@ -89,3 +89,21 @@
   tags: [work-and-labor, economics]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Machine Behavior
+  author: Scalable Cooperation group, MIT Media Lab (Iyad Rahwan)
+  year: 2019
+  url: https://www.youtube.com/@MachineBehavior
+  type: channel
+  description: >-
+    A YouTube channel with a series of video interviews, released alongside the 2019
+    Nature paper "Machine behaviour" by Iyad Rahwan and colleagues. The idea behind it:
+    AI systems now shape our social, economic, and political lives, so we should study
+    how they behave the way social and behavioral scientists study people and animals.
+    Several of the paper's authors talk about this research agenda. Interesting if you
+    come from the social sciences and wonder where your methods fit in AI research.
+    The videos are from 2019, before ChatGPT.
+  level: intermediate
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
