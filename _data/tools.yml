@@ -1,0 +1,36 @@
+# Data & tools
+# One entry per tracker, ranking, data set, or tool.
+# Copy an entry from people.yml or books.yml as a template. See CONTRIBUTING.md.
+- title: TOP500
+  author: Erich Strohmaier, Jack Dongarra, Horst Simon, Martin Meuer and others
+  url: https://top500.org
+  type: dataset
+  description: >-
+    A ranking of the world's 500 fastest supercomputers, published every June and
+    November since 1993. You can see which countries, companies, and research centers
+    own the most computing power. That helps with questions about the tech race
+    between the US and China. Be aware that the biggest private AI
+    clusters (for example those of xAI, Meta, or OpenAI) are not on the list, because
+    their owners do not submit results. The site is technical, with lots of hardware
+    jargon.
+  level: intermediate
+  tags: [data-and-trends, geopolitics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AI Index Report
+  author: Stanford Institute for Human-Centered AI (HAI)
+  url: https://hai.stanford.edu/ai-index
+  type: report
+  description: >-
+    A yearly report from Stanford University that collects data on AI: research,
+    technical performance, the economy, education, policy, and public opinion. All
+    editions since 2017 are online, and the latest one shares the data behind its
+    charts. A good place to find a solid number or chart for a paper. The reports are
+    long (the 2026 edition has over 400 pages), so start with the "Top Takeaways" on
+    the web page and then go to the chapter you need.
+  start_with: The "Top Takeaways" of the latest edition
+  level: intermediate
+  tags: [data-and-trends, economics, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10

@@ -1,4 +1,68 @@
 # Podcasts
 # One entry per podcast (or per episode, if you want to recommend single episodes).
 # Copy an entry from people.yml or books.yml as a template. See CONTRIBUTING.md.
-[]
+- title: 80,000 Hours Podcast
+  author: Rob Wiblin, Luisa Rodriguez and the 80,000 Hours team
+  url: https://80000hours.org/podcast/
+  type: podcast
+  description: >-
+    Long interviews with AI researchers, policymakers, forecasters and skeptics, run by
+    80,000 Hours, a career advice nonprofit that sees itself as part of the effective
+    altruism movement. Most episodes now deal with AI, and the show takes catastrophic
+    risks from advanced AI very seriously. Episodes often run two to three hours or
+    more, but every one comes with a full transcript and chapter timestamps.
+  start_with: The themed "crash course" of 10 key episodes on transformative AI, listed on the podcast page
+  level: intermediate
+  tags: [risk-and-safety, policy-and-governance, forecasting, careers]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Epoch After Hours
+  author: Epoch AI
+  url: https://epoch.ai/epoch-after-hours
+  type: podcast
+  description: >-
+    Researchers from Epoch AI, a nonprofit that collects data on AI progress, give
+    their candid takes on where AI is heading. Topics include AGI timelines,
+    benchmarks, and whether AI could cause explosive economic growth. Guests talk like
+    insiders and assume you know the debates. New episodes are rare: seven between
+    January 2025 and May 2026, some of them several hours long.
+  start_with: '"Forecasting AI progress until 2040" (September 2025)'
+  level: advanced
+  tags: [forecasting, economics, data-and-trends]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: ForeCast
+  author: Forethought
+  url: https://newsletter.forethought.org/s/podcast
+  type: podcast
+  description: >-
+    The podcast of Forethought, a small research nonprofit on AI strategy. Host Fin
+    Moorhouse talks with Forethought researchers and outside thinkers about how to get
+    through a possible "intelligence explosion": AI-enabled coups, concentration of
+    power, AI rights, and life after AGI. The show takes very fast AI progress as its
+    starting point. Interviews often run one to two hours; between them come short
+    AI-voiced readings of Forethought papers.
+  start_with: '"Paths to extreme power concentration" (AI narration, November 2026, 34 min)'
+  level: advanced
+  tags: [risk-and-safety, forecasting, power-and-inequality, philosophy-and-ethics]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Future of Life Institute Podcast
+  author: Future of Life Institute
+  url: https://futureoflife.org/podcast/
+  type: podcast
+  description: >-
+    Interviews from the Future of Life Institute, a nonprofit founded in 2014
+    that works to reduce extreme risks from powerful technologies. Most episodes are
+    about AI: losing control of AI systems, the US-China race, AI in warfare, and what
+    AI companions do to our minds. FLI is an advocacy group that thinks frontier AI is
+    being built "in an unsafe and unaccountable manner", and most guests share
+    that view. Episodes usually run one to one and a half hours.
+  start_with: '"Artificial Intimacy: When Machines Pursue Our Attachment" with Sherry Turkle (October 2026)'
+  level: intermediate
+  tags: [risk-and-safety, policy-and-governance, geopolitics, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10

@@ -15,3 +15,7 @@
   data: videos
   url: /videos/
   blurb: Talks, explainers, and documentaries.
+- name: Data & tools
+  data: tools
+  url: /tools/
+  blurb: Trackers, rankings, and data sets for checking facts and trends.

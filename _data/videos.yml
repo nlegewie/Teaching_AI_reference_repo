@@ -1,4 +1,91 @@
 # Videos
 # One entry per video, talk, or channel. Add a `length` field (e.g. "45 min") for videos.
 # Copy an entry from people.yml or books.yml as a template. See CONTRIBUTING.md.
-[]
+- title: But what is a neural network? (Deep learning, chapter 1)
+  author: Grant Sanderson (3Blue1Brown)
+  year: 2017
+  url: https://www.youtube.com/watch?v=aircAruvnKk
+  type: video
+  length: "19 min"
+  description: >-
+    A classic explainer of what a neural network actually is. Using a network that
+    recognizes handwritten digits, Grant Sanderson shows what neurons, layers, weights
+    and biases are, with beautiful animations. Watch it if you want to see what is
+    under the hood of AI. There is some math (weighted sums, a bit of matrix
+    notation), but it is explained as it goes. Later chapters cover how networks learn.
+  level: intermediate
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Artificial Intelligence: Last Week Tonight with John Oliver"
+  author: John Oliver (HBO)
+  year: 2023
+  url: https://www.youtube.com/watch?v=Sqa8Zo2XWc4
+  type: video
+  length: "28 min"
+  description: >-
+    A funny and surprisingly thorough comedy segment on AI from the US late-night show.
+    John Oliver covers ChatGPT, hallucinations, the "black box" problem, and biased
+    hiring and face recognition tools, and ends with a call for regulation, praising
+    the EU's risk-based approach. A good, light way into the debate if you know
+    nothing yet. It dates from early 2023, so the tech examples are already old.
+    Expect some swearing.
+  level: intro
+  tags: [algorithms-and-society, power-and-inequality, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "AI Expert Answers AI Questions From Twitter (WIRED Tech Support)"
+  author: Gary Marcus (WIRED)
+  year: 2023
+  url: https://www.youtube.com/watch?v=Puo3VkPkNZ4
+  type: video
+  length: "17 min"
+  description: >-
+    The cognitive scientist Gary Marcus answers short questions from social media in
+    quick, plain answers: Will ChatGPT end college essays? Is a Furby AI? How close
+    are self-driving cars? Is the Turing test outdated? Marcus is one of the
+    best-known skeptics of AI hype and doubts that today's language models really
+    understand anything, so you get that view. Easy to watch in pieces. It dates from
+    early 2023.
+  level: intro
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: AlphaGo - The Movie
+  author: Greg Kohs
+  year: 2017
+  url: https://www.youtube.com/watch?v=WXuK6gekU1Y
+  type: video
+  length: "90 min"
+  description: >-
+    An award-winning documentary about the 2016 match in Seoul between the Go
+    champion Lee Sedol and AlphaGo, a program built by the AI lab DeepMind. Go was long
+    seen as too complex for computers, so this was a milestone. The film follows both
+    the DeepMind team and Lee Sedol and works like a sports drama, with no technical
+    knowledge needed. DeepMind itself publishes the film on its YouTube channel, so
+    don't expect a critical take.
+  level: intro
+  tags: [algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: Will robots steal our jobs? The future of work (parts 1 and 2)
+  author: DW Documentary
+  year: 2017
+  url: https://www.youtube.com/watch?v=6IOH7b68byk
+  type: video
+  length: "2 × 43 min"
+  description: >-
+    A two-part documentary from Germany's public international broadcaster about
+    automation and "Industry 4.0." It asks what happens to workers when robots and
+    smarter machines take over tasks in factories and beyond. Easy to follow, no prior
+    knowledge needed. It was made in 2017, before ChatGPT, so it is about robots and
+    industrial automation more than today's AI. Part 2 is linked in the video
+    description.
+  level: intro
+  tags: [work-and-labor, economics]
+  added: 2026-12-10
+  checked: 2026-12-10

@@ -26,7 +26,7 @@
     what we will do, and sell those predictions. A big, influential book about power in
     the digital economy. It is long and dense: the introduction and first chapters give
     you the core argument.
-  level: advanced
+  level: intermediate
   tags: [power-and-inequality, economics]
   added: 2026-12-09
   checked: 2026-12-09
@@ -130,3 +130,54 @@
   tags: [work-and-labor, power-and-inequality]
   added: 2026-12-09
   checked: 2026-12-09
+
+- title: "Race After Technology: Abolitionist Tools for the New Jim Code"
+  author: Ruha Benjamin
+  year: 2019
+  url: https://en.wikipedia.org/wiki/Race_After_Technology
+  type: book
+  description: >-
+    Benjamin, a sociologist at Princeton, shows how technologies that look neutral can
+    build racism into everyday life. She calls this the "New Jim Code," after Michelle
+    Alexander's "The New Jim Crow," and gives you concepts to spot it, such as
+    "default discrimination." Written from an explicitly anti-racist, abolitionist
+    position, with a focus on the US. Engaging but theory-heavy in places. Won the
+    2020 Oliver Cromwell Cox Book Award of the ASA section on race and ethnic minorities.
+  level: intermediate
+  tags: [power-and-inequality, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor"
+  author: Virginia Eubanks
+  year: 2018
+  url: https://en.wikipedia.org/wiki/Automating_Inequality
+  type: book
+  description: >-
+    Eubanks, a political scientist and journalist, looks at what happens when US
+    welfare agencies hand decisions to computer systems. She follows three cases:
+    automated welfare eligibility in Indiana, a housing system for homeless people in
+    Los Angeles, and a model that predicts child abuse in Pittsburgh. Her argument:
+    these tools build a "digital poorhouse" that watches and punishes poor people.
+    Told through the stories of the people affected, so very readable.
+  level: intro
+  tags: [power-and-inequality, algorithms-and-society, policy-and-governance]
+  added: 2026-12-10
+  checked: 2026-12-10
+
+- title: "Algorithms of Oppression: How Search Engines Reinforce Racism"
+  author: Safiya Umoja Noble
+  year: 2018
+  url: https://en.wikipedia.org/wiki/Algorithms_of_Oppression
+  type: book
+  description: >-
+    Noble, trained in sociology and library science, shows that search engines are not
+    neutral. Her starting point: a Google search for "black girls" returned
+    pornography. She argues that commercial search reflects and strengthens racism and
+    sexism. Fixing that, she says, takes companies and governments, not just more
+    diverse engineering teams. Written from a Black feminist perspective. An academic
+    book with many references, and the Google examples are from the 2010s.
+  level: intermediate
+  tags: [power-and-inequality, algorithms-and-society]
+  added: 2026-12-10
+  checked: 2026-12-10
