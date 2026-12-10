@@ -7,7 +7,7 @@ layout: default
 <p class="lead">AI is changing how we work, learn, and govern ourselves. This incomplete collection points you to people, books, podcasts, and videos that I find interesting and helpful in trying to make sense of it all. I try to update it regularly, but with the pace  of new developments and publications, it'll never be truly up to date or anywhere near complete. Sorräy!</p>
 
 <div class="section-grid">
-<a href="{{ '/top-picks/' | relative_url }}"><strong>Top picks</strong><span>Short on time? Start here.</span></a>
+<a href="{{ '/top-picks/' | relative_url }}"><strong>Top picks</strong><span>Some of my favorite pieces.</span></a>
 {%- for c in site.data.categories -%}
 {%- assign n = site.data[c.data] | size -%}
 <a href="{{ c.url | relative_url }}"><strong>{{ c.name }}</strong><span>{{ c.blurb }}{% if n > 0 %} ({{ n }}){% else %} (coming soon){% endif %}</span></a>
@@ -22,6 +22,6 @@ layout: default
 </ul>
 
 <h2>Balance in the sources</h2>
-<p>Currently the resources in these lists lean towards certain perspectives in the debates. For instance, you will find more resources arguing that AI poses a substantial risk to societies (though they usually don't deny the incredible current and potential benefits, either). This bias reflects my own stance on this issue, but I will try to add more counterpoints to these lists. If you know of well-argued such counterpoints, please let me know and I'll have a look and add them to the list.</p>
+<p>Currently the resources I collected lean towards certain perspectives in the debates. For instance, you will find more resources arguing that AI poses a substantial risk to societies (though they usually don't deny the incredible current and potential benefits, either). This bias reflects my own stance on this issue, but I will try to add more counterpoints to these lists. If you know of well-argued such counterpoints, please let me know and I'll have a look and add them to the list.</p>
 
 <p>Missing something? <a href="{{ site.repository_url }}/issues/new/choose">Suggest a resource</a>.</p>
