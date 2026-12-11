@@ -65,7 +65,7 @@
     champion Lee Sedol and AlphaGo, a program built by the AI lab DeepMind. Go was long
     seen as too complex for computers, so this was a milestone. The film follows both
     the DeepMind team and Lee Sedol and works like a sports drama, with no technical
-    knowledge needed. DeepMind itself publishes the film on its YouTube channel, so
+    knowledge needed. DeepMind itself publishes the film on its YouTube channel, and DeepMind as well as YouTube are Alphabet (Google) companies, so
     don't expect a critical take.
   level: intro
   tags: [algorithms-and-society]
@@ -357,8 +357,26 @@
     researchers and governments can do about it. The series takes these risks
     seriously. These are full lectures for a general audience, not short explainers.
   start_with: "2026, Night 1: AI alignment: what's working and what's not (Paul Christiano)"
-  top_pick: true
   level: intro
   tags: [risk-and-safety, policy-and-governance]
+  added: 2026-12-11
+  checked: 2026-12-11
+
+- title: "AI alignment: what's working and what's not"
+  author: Paul Christiano (The Hinton Lectures)
+  year: 2026
+  url: https://www.youtube.com/watch?v=-Ef0ocEoBCs
+  type: video
+  length: "91 min"
+  description: >-
+    The opening night of the 2026 Hinton Lectures in Toronto, introduced by Geoffrey
+    Hinton. Paul Christiano runs the Alignment Research Center. He asks how we can know
+    whether AI systems really do what we intend. Using recent cases of AI behaving in
+    unexpected ways, he looks at which safety approaches work and where they fall short.
+    He takes the risks seriously. The lecture itself runs about 40 minutes (from 14:22),
+    followed by a panel discussion.
+  level: intermediate
+  tags: [risk-and-safety]
+  top_pick: true
   added: 2026-12-11
   checked: 2026-12-11
