@@ -1262,3 +1262,22 @@
   tags: [power-and-inequality, policy-and-governance, risk-and-safety, careers]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Governance of superintelligence
+  author: Sam Altman, Greg Brockman, Ilya Sutskever (OpenAI)
+  year: 2023
+  url: https://openai.com/index/governance-of-superintelligence/
+  type: article
+  description: >-
+    Three of OpenAI's leaders at the time, including CEO Sam Altman, sketch how to
+    govern AI that is far more capable than today's systems. They think AI could
+    outperform experts in most fields within ten years. Their main idea is an
+    international agency, modeled on the nuclear watchdog IAEA, that inspects and
+    audits the most powerful systems. Smaller models and open-source projects should
+    stay free of heavy rules. Keep in mind that the authors run a company that builds
+    this technology, so read it as a policy proposal and as a statement of interest.
+    Short (about 700 words).
+  level: intermediate
+  tags: [policy-and-governance, risk-and-safety]
+  added: 2026-12-10
+  checked: 2026-12-10
