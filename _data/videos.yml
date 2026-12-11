@@ -375,8 +375,27 @@
     unexpected ways, he looks at which safety approaches work and where they fall short.
     He takes the risks seriously. The lecture itself runs about 40 minutes (from 14:22),
     followed by a panel discussion.
-  level: intermediate
+  level: intro
   tags: [risk-and-safety]
   top_pick: true
+  added: 2026-12-11
+  checked: 2026-12-11
+
+- title: "What it's Like Being a Therapist for People Working in AI Right Now"
+  author: 80,000 Hours Podcast (Luisa Rodriguez with Daria Levin)
+  year: 2026
+  url: https://www.youtube.com/watch?v=Xj37aSgvqPQ
+  type: episode
+  length: "120 min"
+  description: >-
+    Daria Levin is a psychotherapist at Oxford Psychotherapy. Many of her clients work
+    on AI safety at AI companies, nonprofits, think tanks, and in government. She
+    describes what fear of an AI catastrophe does to them: hypervigilance, numbness,
+    guilt. She uses the idea of "ambiguous loss" (grieving something that may or may
+    not happen) and gives practical ways to cope. Helpful if worries about AI weigh on
+    you, too. 80,000 Hours takes catastrophic AI risk very seriously. Long and heavy
+    at times, but chapters let you jump in.
+  level: intro
+  tags: [risk-and-safety, careers]
   added: 2026-12-11
   checked: 2026-12-11
