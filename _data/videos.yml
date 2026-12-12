@@ -269,13 +269,14 @@
   description: >-
     A live debate in Toronto in June 2023 on the motion "AI research and development
     poses an existential threat." Yoshua Bengio and Max Tegmark argue for it. Melanie
-    Mitchell and Yann LeCun argue against it. You get the main arguments of both
-    camps in one evening. Most of the audience agreed with the motion before and
+    Mitchell and Yann LeCun argue against it. Keep in mind that LeCun was Meta's chief
+    AI scientist at the time and now runs his own AI start-up. You get the main
+    arguments of both camps in one evening. Most of the audience agreed with the motion before and
     after, but the "no" side gained 3 points and so won under the debate's rules.
   level: intro
   tags: [risk-and-safety]
   added: 2026-12-10
-  checked: 2026-12-10
+  checked: 2026-12-12
 
 - title: "AI Chatbots: Last Week Tonight with John Oliver"
   author: John Oliver (HBO)
@@ -417,3 +418,20 @@
   tags: [economics, work-and-labor, power-and-inequality]
   added: 2026-12-11
   checked: 2026-12-11
+
+- title: Coded Bias
+  author: Shalini Kantayya
+  year: 2020
+  url: https://www.pbs.org/independentlens/documentaries/coded-bias/
+  type: video
+  length: "90 min"
+  description: >-
+    A documentary that follows Joy Buolamwini after she found that face recognition
+    software did not see her dark-skinned face. It shows her push for laws against
+    biased algorithms in the US. Along the way you meet many well-known critics of AI,
+    among them Cathy O'Neil, Safiya Noble, Timnit Gebru, and Virginia Eubanks. A good
+    way into debates about algorithms and discrimination.
+  level: intro
+  tags: [algorithms-and-society, power-and-inequality, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12

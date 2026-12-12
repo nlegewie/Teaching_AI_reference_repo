@@ -306,3 +306,20 @@
   tags: [data-and-trends, geopolitics]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Anthropic Economic Index
+  author: Anthropic
+  url: https://www.anthropic.com/economic-index
+  type: dataset
+  description: >-
+    Company data: Anthropic, which makes the chatbot Claude, publishes this data on how
+    people use Claude. Since February 2025, it has sorted anonymized conversations by
+    work task and occupation. Reports appear several times a year. The June 2026 report,
+    for example, shows personal use rising on weekends. You can download the data for
+    free on Hugging Face. Keep in mind: it covers only Claude users, and Anthropic has a
+    stake in how people see AI's economic effects.
+  start_with: 'The latest report, "Cadences" (June 2026)'
+  level: intermediate
+  tags: [data-and-trends, work-and-labor, economics]
+  added: 2026-12-12
+  checked: 2026-12-12

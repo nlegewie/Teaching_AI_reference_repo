@@ -66,3 +66,35 @@
   tags: [risk-and-safety, policy-and-governance, geopolitics, algorithms-and-society]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: Tech Won't Save Us
+  author: Paris Marx
+  url: https://techwontsave.us
+  type: podcast
+  description: >-
+    A weekly interview show, running since 2020 and made with The Nation. Canadian tech
+    critic Paris Marx talks with a new guest each Thursday about the tech industry and
+    its big promises. The show comes from the left: it treats technology as political
+    and asks how to build it for the public good. Many recent episodes are about AI, for
+    example data centers, AI in schools, and tech money in elections. Some background on
+    tech news helps.
+  start_with: '"Data Vampires Redux", part 3: "Sacrificing for AI" (September 2026)'
+  level: intermediate
+  tags: [power-and-inequality, environment, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Machine Gods
+  author: Kevin Roose and Casey Newton
+  url: https://machinegods.fm
+  type: podcast
+  description: >-
+    A free AI podcast from Kevin Roose and Casey Newton, who hosted the New York Times
+    show Hard Fork until 2026. They launched it with NPR in October 2026. Two episodes
+    come out each week: one with interviews, one with news and analysis. They call
+    their stance "AI realism": they take warnings about AI seriously but reject both
+    hype and doom, and say "nothing is inevitable." Also on YouTube as a video.
+  level: intro
+  tags: [news-and-current-events, risk-and-safety]
+  added: 2026-12-12
+  checked: 2026-12-12

@@ -180,3 +180,153 @@
   tags: [power-and-inequality, algorithms-and-society]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: "AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference"
+  author: Arvind Narayanan, Sayash Kapoor
+  year: 2024
+  url: https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil
+  type: book
+  description: >-
+    Two computer scientists from Princeton explain which AI tools work and which are
+    sold on false promises. They separate different kinds of AI. Their sharpest attack
+    is on AI that claims to predict people's futures, for example in hiring, insurance,
+    or criminal justice. They also argue that AI is not an existential risk: the danger
+    lies in how people and companies use it. Clear and full of examples.
+  level: intro
+  tags: [algorithms-and-society, risk-and-safety]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "The AI Con: How to Fight Big Tech's Hype and Create the Future We Want"
+  author: Emily M. Bender, Alex Hanna
+  year: 2025
+  url: https://www.penguin.co.uk/books/468070/the-ai-con-by-hanna-emily-m-bender-and-alex/9781529949902
+  type: book
+  description: >-
+    A linguist (Bender, co-author of the "Stochastic Parrots" paper) and a sociologist
+    (Hanna, director of research at DAIR) argue that most talk about AI is hype. In
+    their view, the hype helps tech companies take data, watch users, and cheapen
+    human work in art, care, and the media. They show where AI tools in health,
+    education, and policing fail people. A polemic, and a fun one: read it as a
+    strong position in the debate, not as a neutral overview.
+  level: intro
+  tags: [power-and-inequality, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Unmasking AI: My Mission to Protect What Is Human in a World of Machines"
+  author: Joy Buolamwini
+  year: 2023
+  url: https://www.penguinrandomhouse.com/books/670356/unmasking-ai-by-dr-joy-buolamwini/9780593241851/
+  type: book
+  description: >-
+    A memoir by the MIT researcher who showed that face recognition from major tech
+    companies works worse for women and people with darker skin. Buolamwini tells how
+    she found the problem, what she calls the "coded gaze," and how she founded the
+    Algorithmic Justice League to fight it. A personal and easy read. Pairs well with
+    the documentary Coded Bias, in which she is the main figure.
+  level: intro
+  tags: [power-and-inequality, algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: The Ordinal Society
+  author: Marion Fourcade, Kieran Healy
+  year: 2024
+  url: https://www.kieranhealy.org/publications/tos
+  type: book
+  description: >-
+    Two sociologists (Berkeley and Duke) argue that digital capitalism turns life into
+    rankings. Companies and institutions record, classify, and score almost everything
+    you do, then sort and match you by those scores. The authors show how this order
+    can make existing hierarchies look fair and earned. Academic and argument-heavy.
+    The book's website has the first twenty pages as a free PDF.
+  level: intermediate
+  tags: [algorithms-and-society, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Artificial Communication: How Algorithms Produce Social Intelligence"
+  author: Elena Esposito
+  year: 2022
+  url: https://doi.org/10.7551/mitpress/14189.001.0001
+  type: book
+  description: >-
+    Do machines think? Esposito, a sociologist at Bielefeld and Bologna, asks a
+    different question. In her view, algorithms matter because we have learned to
+    communicate with them, not because they think like us. So she speaks of
+    "artificial communication" instead of artificial intelligence. Esposito was a
+    student of Niklas Luhmann and works with his systems theory, and the book is
+    abstract and theory-heavy. Open access: free to read online.
+  level: advanced
+  tags: [algorithms-and-society, philosophy-and-ethics]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Artificial Intelligence: A Guide for Thinking Humans"
+  author: Melanie Mitchell
+  year: 2019
+  url: https://www.penguin.co.uk/books/294649/artificial-intelligence/9780241404829.html
+  type: book
+  description: >-
+    A computer scientist explains how today's AI works and where it falls short.
+    Mitchell (Portland State University and Santa Fe Institute) walks through how
+    machines learn, see, and handle language, and asks whether they understand
+    anything. She is open about what the field has achieved and where it hits limits.
+    Clear and patient, for readers with no technical background. Written before
+    ChatGPT, so the parts on language models are dated.
+  level: intro
+  tags: [philosophy-and-ethics]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity"
+  author: Daron Acemoglu, Simon Johnson
+  year: 2023
+  url: https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/
+  type: book
+  description: >-
+    Two MIT economists argue that new technology does not automatically make everyone
+    better off. Acemoglu and Johnson trace a thousand years of history, from medieval
+    farming to AI. Again and again, the people in power shaped technology and kept
+    most of the gains. Their point for today: AI can create good jobs, but only if
+    society takes control back from a few tech leaders. Both won the 2024 Nobel Prize
+    in economics. Over 500 pages and dense in places.
+  level: intermediate
+  tags: [economics, power-and-inequality, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI"
+  author: Karen Hao
+  year: 2025
+  url: https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/9780593657508
+  type: book
+  description: >-
+    Karen Hao, who covered AI for MIT Technology Review and the Wall Street Journal,
+    tells the story of OpenAI. She first saw it as a well-meaning nonprofit. Her
+    reporting changed her mind. OpenAI's goals need vast
+    amounts of chips, data, energy, and water, plus low-paid data workers in the
+    Global South. It also covers Sam Altman's brief firing in 2023. Her
+    argument: a few huge companies now dominate AI, while others bear the human and
+    environmental costs. Nearly 500 pages.
+  level: intro
+  tags: [power-and-inequality, environment, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Data Grab: The New Colonialism of Big Tech and How to Fight Back"
+  author: Ulises A. Mejias and Nick Couldry
+  year: 2024
+  url: https://www.penguin.com.au/books/data-grab-9780753560204
+  type: book
+  description: >-
+    Media scholar Ulises Mejias and LSE sociologist Nick Couldry coined the term "data
+    colonialism." Their argument: Big Tech takes our data the way colonial powers once
+    took land, and each click on "accept" helps it happen. They do not mean this as a
+    metaphor. They trace the history of colonialism and tell stories of people who
+    fought back. A clear critique of corporate power, 320 pages.
+  level: intro
+  tags: [power-and-inequality, algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12

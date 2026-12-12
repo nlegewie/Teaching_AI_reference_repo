@@ -55,11 +55,13 @@
     An economics course on Coursera. Six modules cover technological progress,
     economic growth, labor markets and inequality, and economic policy. The last one
     asks what AI that transforms the whole economy would mean. Coursera lists it as
-    advanced, and it works with economic models. The certificate costs money.
+    advanced, and it works with economic models. Korinek also advises Anthropic on
+    economics, as a member of its Economic Advisory Council. The certificate costs
+    money.
   level: advanced
   tags: [economics, work-and-labor, power-and-inequality]
   added: 2026-12-10
-  checked: 2026-12-10
+  checked: 2026-12-12
 
 - title: Elements of AI
   author: University of Helsinki and MinnaLearn

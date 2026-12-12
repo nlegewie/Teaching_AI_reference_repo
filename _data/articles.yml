@@ -356,12 +356,13 @@
     A direct reply to AI 2027 and other "AGI very soon" forecasts on this list. Erdil
     expects AI to take over all remote work in about 20 years, not two or three. He
     thinks spending on AI will slow down, as it did after the dotcom boom, and that
-    a lack of computing power will hold back AI research. Dense with economic and
-    hardware numbers. Read it next to the short-timeline pieces.
+    a lack of computing power will hold back AI research. Erdil wrote this just after
+    co-founding Mechanize, a start-up that aims to automate all work. Dense with
+    economic and hardware numbers. Read it next to the short-timeline pieces.
   level: advanced
   tags: [forecasting, economics]
   added: 2026-12-10
-  checked: 2026-12-10
+  checked: 2026-12-12
 
 - title: How big could an "AI Manhattan Project" get?
   author: Arden Berg, Anson Ho (Epoch AI)
@@ -388,12 +389,13 @@
     An influential series that argues our century could be the most important one for
     humanity. Karnofsky, co-founder of GiveWell and Open Philanthropy, says advanced AI
     may arrive this century and speed up science so much that the world changes beyond
-    recognition, and that we are not ready. Written for general readers. This page
+    recognition, and that we are not ready. Karnofsky now works at Anthropic, which
+    his wife Daniela Amodei co-founded. Written for general readers. This page
     gives a summary and a roadmap. There is also an audio version and a free e-book.
   level: intermediate
   tags: [forecasting, risk-and-safety]
   added: 2026-12-10
-  checked: 2026-12-10
+  checked: 2026-12-12
 
 - title: Does AI Progress Have a Speed Limit?
   author: Ajeya Cotra, Arvind Narayanan (Asterisk Magazine)
@@ -533,12 +535,12 @@
     The risk side of "Machines of Loving Grace". The Anthropic CEO goes through five
     dangers of powerful AI: AI pursuing its own goals, bioweapons, power grabs and
     surveillance, economic disruption, and wider instability. He proposes transparency
-    laws first and stricter rules once there is clear evidence of danger. Interesting
-    as the view of a company leader. Very long.
+    laws first and stricter rules once there is clear evidence of danger. Keep in mind
+    that he leads an AI company. Very long.
   level: intermediate
   tags: [risk-and-safety, policy-and-governance]
   added: 2026-12-10
-  checked: 2026-12-10
+  checked: 2026-12-12
 
 - title: How persistent is the inference cost burden?
   author: JS Denain (Epoch AI)
@@ -902,11 +904,12 @@
     use five gauges: how much the investment strains the economy, whether revenues
     match spending, how fast revenue grows, how high valuations are, and how stable
     the funding is. Each gauge shows green, amber, or red. A June 2026 update still
-    says "no bubble." You need a free subscription to read past the first gauge.
+    says "no bubble." Keep in mind that Azhar invests in AI start-ups and stocks
+    himself. You need a free subscription to read past the first gauge.
   level: intermediate
   tags: [economics, data-and-trends]
   added: 2026-12-10
-  checked: 2026-12-10
+  checked: 2026-12-12
 
 - title: AI Is Blurring the Definition of Artist
   author: Ahmed Elgammal (American Scientist)
@@ -1281,3 +1284,523 @@
   tags: [policy-and-governance, risk-and-safety]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?"
+  author: Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell
+  year: 2021
+  url: https://doi.org/10.1145/3442188.3445922
+  type: article
+  description: >-
+    One of the most cited critiques of large language models, written before ChatGPT.
+    The authors list the costs of ever bigger models: energy use, biased training data,
+    and text that sounds meaningful but has no understanding behind it. The paper is
+    also famous for its backstory: Google pushed out co-author Timnit Gebru in a
+    dispute over it. "Shmargaret Shmitchell" is a pseudonym for Margaret Mitchell,
+    who was then still at Google. A free academic paper with some technical sections.
+  level: intermediate
+  tags: [algorithms-and-society, power-and-inequality, environment]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Machine Bias
+  author: Julia Angwin, Jeff Larson, Surya Mattu, Lauren Kirchner (ProPublica)
+  year: 2016
+  url: https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
+  type: article
+  description: >-
+    A landmark piece of data journalism. ProPublica checked COMPAS, a software that US
+    courts use to predict whether a defendant will commit another crime. The
+    journalists followed over 7,000 people in Florida for two years. The software
+    wrongly flagged Black defendants as high risk almost twice as often as white
+    defendants. The article started a big debate about what a "fair" algorithm is,
+    and you can read the methods and the data too.
+  level: intro
+  tags: [algorithms-and-society, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "AI Act: Regulatory framework for AI"
+  author: European Commission
+  url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+  type: website
+  description: >-
+    The European Commission's own overview of the EU AI Act, the first broad law on
+    AI anywhere. It explains the Act's core idea: the higher the risk of an AI use,
+    the stricter the rules. Social scoring is banned, CV-sorting tools and exam
+    scoring count as high risk, and chatbots must say that they are chatbots. Plain
+    language with many examples, plus a timeline of when which rules apply. Keep in
+    mind that this is the law's author describing its own law.
+  level: intro
+  tags: [policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act), official text"
+  author: European Parliament and Council of the European Union
+  year: 2024
+  url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+  type: legal text
+  description: >-
+    The full legal text of the EU AI Act, as published in the Official Journal in
+    July 2024. Use it when you want to check what the law actually says instead of
+    what others say about it. It is very long and written in legal language, so
+    don't read it from start to finish: look up single articles. Available in all
+    24 EU languages, including German. Later amendments are not part of this
+    version.
+  level: advanced
+  tags: [policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Xenophobic Machines: Discrimination through unregulated use of algorithms in the Dutch childcare benefits scandal"
+  author: Amnesty International
+  year: 2021
+  url: https://www.amnesty.org/en/documents/eur35/4686/2021/en/
+  type: report
+  description: >-
+    A human rights report on one of Europe's biggest algorithm scandals. The Dutch
+    tax authority used a self-learning system to flag fraud in childcare benefits,
+    and it treated not having Dutch nationality as a risk factor. Tens of thousands
+    of parents, many from ethnic minorities and low-income families, were wrongly
+    accused of fraud, and the scandal brought down the Dutch government in 2021.
+    Amnesty explains how the system worked and sets out what governments should
+    change. Parts of the report use human rights law.
+  level: intermediate
+  tags: [algorithms-and-society, power-and-inequality, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Austria's employment agency rolls out discriminatory algorithm, sees no problem
+  author: Nicolas Kayser-Bril (AlgorithmWatch)
+  year: 2019
+  url: https://algorithmwatch.org/en/austrias-employment-agency-ams-rolls-out-discriminatory-algorithm/
+  type: article
+  description: >-
+    A short investigative article on the algorithm of Austria's public employment
+    agency (AMS). It sorts job seekers into three groups by their chances on the job
+    market, and the lowest group gets less support. Being a woman, being disabled,
+    or being over 30 lowers your score, and so does having children, but only for
+    women. The agency defends the system, while legal experts think it breaks EU
+    anti-discrimination law. An update notes that Austria's data protection authority
+    declared the system illegal in 2020.
+  level: intro
+  tags: [algorithms-and-society, power-and-inequality, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Royal Commission into the Robodebt Scheme, final report
+  author: Catherine Holmes (Royal Commissioner)
+  year: 2023
+  url: https://robodebt.royalcommission.gov.au/
+  type: report
+  description: >-
+    The official inquiry into "Robodebt," an automated Australian scheme that sent
+    debt notices to welfare recipients from 2016 on. It compared yearly tax data with
+    fortnightly welfare records and averaged the income, which produced wrong debts
+    for hundreds of thousands of people. The commission called it "a crude and cruel
+    mechanism, neither fair nor legal" and made 57 recommendations. Robodebt was not
+    AI but simple automated data matching, which makes it a good case for automated
+    decisions in the welfare state in general. The report is very long, so start
+    with the overview.
+  level: intermediate
+  tags: [algorithms-and-society, power-and-inequality, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Can Generative AI improve social science?
+  author: Christopher A. Bail
+  year: 2024
+  url: https://doi.org/10.1073/pnas.2314021121
+  type: article
+  description: >-
+    Duke sociologist Chris Bail asks what generative AI could do for social science
+    research. He goes through surveys, online experiments, text analysis, and
+    agent-based models (computer simulations of many interacting people). Then he
+    lists the problems: biased training data, ethics, replication, energy use, and a
+    flood of low-quality studies. His answer is open-source tools that researchers
+    build and control themselves. A short academic paper, free to read, written for
+    social scientists.
+  level: intermediate
+  tags: [algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Out of One, Many: Using Language Models to Simulate Human Samples"
+  author: Lisa P. Argyle, Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, David Wingate
+  year: 2023
+  url: https://doi.org/10.1017/pan.2023.2
+  type: article
+  description: >-
+    Can a language model answer a survey like real people do? A team of political
+    scientists and computer scientists gave GPT-3 the backstories of thousands of
+    respondents from US election studies. These "silicon samples" predicted vote
+    choice and survey answers in patterns close to the human data. The paper started
+    the debate about using AI in place of survey respondents. The idea is easy to
+    follow, but the methods get statistical. It covers only US politics and GPT-3.
+  level: advanced
+  tags: [algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Machine behaviour
+  author: Iyad Rahwan and 22 co-authors
+  year: 2019
+  url: https://doi.org/10.1038/s41586-019-1138-y
+  type: article
+  description: >-
+    A review in Nature by 23 researchers from computer science, biology,
+    and the social sciences. They argue that we should study AI systems as actors,
+    the way biologists study animal behaviour. They ask how a machine's behaviour
+    works, develops, what it does, and where it came from, for single machines,
+    groups of machines, and humans and machines together. Examples range from
+    trading bots to risk scores in criminal justice. Written before ChatGPT. The
+    "Machine Behavior" video channel goes with it.
+  level: intermediate
+  tags: [algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: The Society of Algorithms
+  author: Jenna Burrell, Marion Fourcade
+  year: 2021
+  url: https://escholarship.org/uc/item/3xv4b9dm
+  type: article
+  description: >-
+    A review article by two Berkeley sociologists on how algorithms and big data have
+    entered almost every major social institution. They name a new "coding elite" of
+    developers, tech CEOs, investors, and professors who control data and software.
+    Below them sits the "cybertariat," the low-paid or unpaid people who produce and
+    work the data. Written for sociologists and dense with references, but a good map
+    of the field. The link goes to a free copy.
+  level: advanced
+  tags: [algorithms-and-society, power-and-inequality, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Do Artifacts Have Politics?
+  author: Langdon Winner
+  year: 1980
+  url: https://www.amacad.org/publication/daedalus/artifacts-politics
+  type: article
+  description: >-
+    A classic essay on whether things can be political. Winner's best-known example:
+    Robert Moses built the overpasses on Long Island so low that buses could not pass,
+    which kept poorer and Black residents away from Jones Beach. Winner argues that
+    design choices can settle questions of power, and that some technologies favor
+    certain social orders. Written long before today's AI, but a key text for thinking
+    about it. Free to read.
+  level: intermediate
+  tags: [power-and-inequality, philosophy-and-ethics]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox"
+  author: Paul A. David
+  year: 1990
+  url: https://www.econbiz.de/Record/the-dynamo-and-the-computer-an-historical-perspective-on-the-modern-productivity-paradox/10005571763
+  type: article
+  description: >-
+    Why did computers not make the economy more productive in the 1980s? Economist Paul
+    David compares the computer with the electric dynamo. Factories electrified slowly,
+    so the productivity gains from electricity came decades after the invention. David
+    argues that new technologies need time to spread before they pay off. Short (seven
+    pages) but written for economists. People cite it today when they ask why AI has
+    not yet boosted productivity.
+  level: advanced
+  tags: [economics]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "The History of Technological Anxiety and the Future of Economic Growth: Is This Time Different?"
+  author: Joel Mokyr, Chris Vickers, Nicolas L. Ziebarth
+  year: 2015
+  url: https://doi.org/10.1257/jep.29.3.31
+  type: article
+  description: >-
+    Is this time different? Three economists look at how people have worried about
+    technology in the past. They sort the worries into three kinds. Machines will take
+    our jobs. Losing work will harm our well-being. Or the opposite: the big inventions
+    are all behind us. The authors use history to judge whether today's fears are new.
+    Written for a broad economics audience. Free to read at the journal.
+  level: intermediate
+  tags: [economics, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
+  author: Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, Rei Mariman
+  year: 2025
+  url: https://doi.org/10.1073/pnas.2422633122
+  type: article
+  description: >-
+    A field experiment with nearly 1,000 high school math students in Turkey. Some
+    practiced with plain ChatGPT (GPT-4), others with a GPT-4 tutor that gave hints
+    instead of answers. Both groups did better in practice. But on the exam without AI,
+    the plain ChatGPT group scored 17% lower than students who never had AI. The tutor
+    version largely avoided this harm. The results get statistical, but the abstract
+    and introduction are easy to follow. Free to read.
+  level: intermediate
+  tags: [education, algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Guidance for generative AI in education and research
+  author: Fengchun Miao, Wayne Holmes (UNESCO)
+  year: 2023
+  url: https://doi.org/10.54675/EWZM9535
+  type: report
+  description: >-
+    UNESCO's global guidance on generative AI in schools and universities. Fengchun
+    Miao (UNESCO) and Wayne Holmes (University College London) wrote it. It explains
+    what generative AI is and proposes steps for governments, providers, and schools,
+    for example to protect data privacy. One concrete proposal: nobody under 13 should
+    use these tools on their own. Written for policymakers, so expect official language.
+    44 pages, free to download.
+  level: intermediate
+  tags: [education, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task"
+  author: Nataliya Kosmyna, Eugene Hauptmann, Ye Tong Yuan, Jessica Situ, Xian-Hao Liao, Ashly Vivian Beresnitzky, Iris Braunstein, Pattie Maes
+  year: 2025
+  url: https://arxiv.org/abs/2506.08872
+  type: article
+  description: >-
+    MIT Media Lab researchers measured the brain activity (EEG) of 54 people writing
+    essays over four months, with ChatGPT, a search engine, or no tools. The ChatGPT
+    group showed the weakest brain connectivity and struggled to quote their own
+    essays. Headlines said "ChatGPT makes you dumb." The authors reject that. Read with
+    care: it is a preprint without peer review, with a small sample. Over 200 pages,
+    so start with the project page at the MIT Media Lab.
+  level: advanced
+  tags: [education, algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence"
+  author: Erik Brynjolfsson, Bharat Chandar, Ruyu Chen
+  year: 2025
+  url: https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/
+  type: article
+  description: >-
+    Is AI already costing people their jobs? Stanford economists use payroll data on
+    millions of US workers. They find no broad job losses. But young workers (22 to
+    25) in AI-exposed jobs fall behind: their employment is 19% below where it would
+    be had it kept pace with less-exposed peers. The gap comes from less hiring,
+    mainly in jobs where AI takes over tasks. The authors call these early,
+    descriptive facts, not proof of cause. Revised August 2026. Free PDF.
+  level: intermediate
+  tags: [work-and-labor, economics, data-and-trends]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI"
+  author: Anders Humlum, Emilie Vestergaard
+  year: 2025
+  url: https://www.nber.org/papers/w33777
+  type: article
+  description: >-
+    Two economists link surveys of Danish workers to records of their
+    earnings and hours. Most employers in AI-exposed jobs now use chatbots. Yet two
+    years after ChatGPT, earnings and hours have not moved: the authors rule out
+    effects above 2%. The change happens below the surface, as employers reorganize
+    tasks. First circulated in 2025 as "Large Language Models, Small Labor Market
+    Effects." A useful contrast to "Canaries in the Coal Mine?" Heavy on statistics.
+    Free version at RFBerlin.
+  level: advanced
+  tags: [work-and-labor, economics, data-and-trends]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality"
+  author: Fabrizio Dell'Acqua, Edward McFowland, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, Karim R. Lakhani
+  year: 2026
+  url: https://doi.org/10.1287/orsc.2025.21838
+  type: article
+  description: >-
+    A field experiment with 758 consultants at Boston Consulting Group. On 18 tasks,
+    consultants with GPT-4 finished 12% more tasks, worked 25%
+    faster, and delivered better work. On one task chosen to lie outside what AI does
+    well, they were 19% less likely to get it right. The authors call this the
+    "jagged frontier": AI helps with some tasks and hurts with others that look just
+    as hard. Ethan Mollick is a co-author. A working paper version is on
+    SSRN.
+  level: intermediate
+  tags: [work-and-labor, economics]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Hollywood writers went on strike to protect their livelihoods from generative AI. Their remarkable victory matters for all workers."
+  author: Molly Kinder (Brookings)
+  year: 2024
+  url: https://www.brookings.edu/articles/hollywood-writers-went-on-strike-to-protect-their-livelihoods-from-generative-ai-their-remarkable-victory-matters-for-all-workers/
+  type: article
+  description: >-
+    In 2023, Hollywood writers struck for 148 days, and AI became a central issue.
+    Molly Kinder of the Brookings Institution explains what they won. AI cannot be
+    credited as a writer, and studios cannot force writers to use it. So the writers
+    did not ban AI, they set rules for it. Kinder sees a model for other workers, but
+    most workers exposed to AI have no union. The actors' strike (SAG-AFTRA) gets
+    only a brief mention. Long, about 7,000 words.
+  level: intro
+  tags: [work-and-labor, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Explainer: Algorithmic Management in the Workplace"
+  author: Alexandra Mateescu, Aiha Nguyen (Data & Society)
+  year: 2019
+  url: https://datasociety.net/library/algorithmic-management-in-the-workplace/
+  type: report
+  description: >-
+    What happens when software, not a human boss, sets your schedule and rates your
+    work? This short explainer from Data & Society, a US research institute, calls it
+    "algorithmic management." The authors trace it through ride-hail apps, delivery,
+    retail, and hotel work. They argue it shifts power toward companies: more
+    surveillance, more pressure, less room for workers' own judgment. Written in
+    2019, before the current AI boom, but it lays out the basic ideas well. 16 pages,
+    free.
+  level: intermediate
+  tags: [work-and-labor, algorithms-and-society, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Why 'open' AI systems are actually closed, and why this matters"
+  author: David Gray Widder, Meredith Whittaker, Sarah Myers West
+  year: 2024
+  url: https://doi.org/10.1038/s41586-024-08141-1
+  type: article
+  description: >-
+    Tech companies like to call their AI models "open." Three researchers ask what
+    that means. They look at models, data, labor, software frameworks, and
+    computing power. Openness can bring transparency and lets others reuse and build
+    on a system. But the key resources stay with a few large companies. The authors
+    argue that talk of "open" AI often strengthens these firms instead of limiting
+    their power. Meredith Whittaker co-founded the AI Now Institute (see People).
+    Short but dense.
+  level: intermediate
+  tags: [power-and-inequality, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "Computational Power and AI"
+  author: Jai Vipra, Sarah Myers West (AI Now Institute)
+  year: 2023
+  url: https://ainowinstitute.org/publications/compute-and-ai
+  type: report
+  description: >-
+    Large AI models need huge amounts of computing power ("compute"): special chips
+    and the data centers that run them. This report from the AI Now Institute (see
+    People) explains why that matters. Compute is scarce, and a handful of firms
+    control it. TSMC makes the chips, Nvidia designs them, and Amazon, Google, and
+    Microsoft rent out cloud capacity. The authors argue that this gives these firms
+    great market power, and they propose antitrust steps to limit it. Free online.
+  level: intermediate
+  tags: [power-and-inequality, policy-and-governance, economics]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Field-building and the epistemic culture of AI safety
+  author: Shazeda Ahmed, Klaudia Jaźwińska, Archana Ahlawat, Amy Winecoff, Mona Wang
+  year: 2024
+  url: https://firstmonday.org/ojs/index.php/fm/article/view/13626
+  type: article
+  description: >-
+    A social-science study of the AI safety community itself. The authors show how
+    people around effective altruism, longtermism, and existential risk built a field
+    through online forums, career advice, forecasting, research, and prize contests.
+    Many safety entries on this list come from this community, so this helps you read
+    them with some distance. Its main funder, Open Philanthropy, runs on the fortune of
+    Facebook co-founder Dustin Moskovitz. Read it with the tech-right entries below.
+    Academic but readable. Free.
+  level: intermediate
+  tags: [risk-and-safety, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence"
+  author: Timnit Gebru, Émile P. Torres
+  year: 2024
+  url: https://doi.org/10.5210/fm.v29i4.13636
+  type: article
+  description: >-
+    Computer scientist Timnit Gebru (see DAIR in People) and philosopher Émile P.
+    Torres coin "TESCREAL" for seven related ideologies, from transhumanism to
+    effective altruism and longtermism. They argue that the race to build AGI has roots
+    in twentieth-century eugenics and harms the groups eugenics targeted. Their twist:
+    safety "doomers" and tech-right accelerationists come from the same bundle. Marc
+    Andreessen even called himself a "TESCREAList". A sharp polemic, disputed by those
+    it criticizes. Long. Free.
+  level: intermediate
+  tags: [philosophy-and-ethics, power-and-inequality, risk-and-safety]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: The Techno-Optimist Manifesto
+  author: Marc Andreessen (Andreessen Horowitz)
+  year: 2023
+  url: https://a16z.com/the-techno-optimist-manifesto/
+  type: article
+  description: >-
+    A tech-right primary source: read it as a statement of interest. The "tech right"
+    are Silicon Valley investors who backed Trump in 2024 and want light rules on AI
+    and crypto. Andreessen, a leading figure allied with the Trump administration,
+    advised Trump's transition and recruited for DOGE. His firm a16z holds large AI
+    stakes and co-funds a super PAC fighting state AI laws. The manifesto says slowing
+    AI "will cost lives" and calls "existential risk" an enemy. About 5,000 words.
+  level: intro
+  tags: [power-and-inequality, policy-and-governance, risk-and-safety]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: "The Tech Right: Silicon Valley's Ascendant Illiberalism"
+  author: Drew Mitnick (Green European Journal)
+  year: 2024
+  url: https://www.greeneuropeanjournal.eu/silicon-valley-ascendant-illiberalism/
+  type: article
+  description: >-
+    A short analysis of the tech right as a political force, written just before the
+    2024 US election. Mitnick traces how investors such as Peter Thiel, Marc Andreessen,
+    David Sacks, and Elon Musk moved toward Trump. He argues they mix real ideology with
+    self-interest: lower taxes, loose competition rules, and no AI or crypto regulation.
+    Written from a green, pro-EU, openly critical view. It predates Trump's second term.
+    Pairs well with the Andreessen manifesto above. Free.
+  level: intro
+  tags: [power-and-inequality, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: China's AI Regulations and How They Get Made
+  author: Matt Sheehan (Carnegie Endowment for International Peace)
+  year: 2023
+  url: https://carnegieendowment.org/research/2023/07/chinas-ai-regulations-and-how-they-get-made
+  type: report
+  description: >-
+    Matt Sheehan, a China expert at the Carnegie Endowment think tank, explains how
+    China regulates AI and who writes the rules. He walks through three regulations: on
+    recommendation algorithms (2021), deepfakes (2022), and generative AI (a 2023
+    draft). Controlling information is a central goal of all three. Still, Sheehan
+    argues other countries can learn from them, for example from China's algorithm
+    registry. Part one of a three-part series. Expect many agency names. Free.
+  level: intermediate
+  tags: [policy-and-governance, geopolitics]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: How People Use ChatGPT
+  author: Aaron Chatterji, Thomas Cunningham, David Deming, Zoe Hitzig, Christopher Ong, Carl Yan Shan, Kevin Wadman (OpenAI and Harvard)
+  year: 2025
+  url: https://www.nber.org/papers/w34255
+  type: report
+  description: >-
+    OpenAI's own economists and Harvard economist David Deming analyzed about 1.5
+    million ChatGPT conversations without reading them directly. By July 2025, about 10%
+    of the world's adults used ChatGPT. Over 70% of messages had nothing to do with
+    work, up from 53%. People mostly want practical guidance, information, or help with
+    writing. Coding is a small share. Keep in mind: most authors work for OpenAI, and
+    the study rests on the company's internal data. An economics working paper.
+  level: intermediate
+  tags: [data-and-trends, economics, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12

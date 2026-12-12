@@ -204,3 +204,129 @@
   tags: [algorithms-and-society, philosophy-and-ethics]
   added: 2026-12-10
   checked: 2026-12-10
+
+- title: AI Now Institute
+  url: https://ainowinstitute.org
+  type: research group
+  description: >-
+    A US research institute that studies how AI concentrates power in the hands of a
+    few tech companies. Kate Crawford and Meredith Whittaker founded it at New York
+    University in 2017. Today Amba Kak and Sarah Myers West lead it as an independent
+    nonprofit. Its yearly "Landscape" reports make a clear political argument: treat
+    AI as a fight about corporate power, not about progress. The focus is on US policy.
+  start_with: The executive summary of "Artificial Power," the 2025 Landscape report.
+  level: intermediate
+  tags: [power-and-inequality, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: DAIR (Distributed AI Research Institute)
+  url: https://www.dair-institute.org
+  type: research group
+  description: >-
+    Timnit Gebru founded DAIR in 2021, a year after Google forced her out of its
+    Ethical AI team. It is an independent institute of researchers, activists, and
+    engineers spread across the world. DAIR studies AI from the side of the people it
+    affects most, and it is openly critical of AI hype and Big Tech. Its research
+    papers can be academic, but its podcast is easy to get into.
+  start_with: An episode of the podcast "Mystery AI Hype Theater 3000," in which Emily M. Bender and Alex Hanna take apart AI hype.
+  level: intermediate
+  tags: [power-and-inequality, algorithms-and-society]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Data & Society
+  url: https://datasociety.net
+  type: research group
+  description: >-
+    An independent research institute in New York that studies the social side of
+    data, automation, and AI. The researcher danah boyd founded it in 2014. Its
+    programs cover work, health, democracy, and climate, and many of its researchers
+    are social scientists. You will find long reports and policy briefs, but also
+    shorter essays on its blog, Points.
+  start_with: The blog Points, for short essays on current topics.
+  level: intermediate
+  tags: [algorithms-and-society, work-and-labor, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Ada Lovelace Institute
+  url: https://www.adalovelaceinstitute.org
+  type: research group
+  description: >-
+    An independent research institute in London that wants data and AI to "work for
+    people and society." The Nuffield Foundation set it up in 2018 and funds it. It
+    writes mainly about regulation and AI in the public sector, with a UK and European
+    focus. Together with the Alan Turing Institute it runs a large representative survey
+    on what the British public thinks about AI. Most reports are written for
+    policymakers, so expect some policy language.
+  start_with: '"How do people feel about AI?", the survey report with the Alan Turing Institute.'
+  level: intermediate
+  tags: [policy-and-governance, data-and-trends]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: AlgorithmWatch
+  url: https://algorithmwatch.org/en/
+  type: research group
+  description: >-
+    A non-profit organization in Berlin and Zurich that investigates how algorithms
+    and AI affect people's lives, and campaigns for rules that protect them. The
+    journalist Matthias Spielkamp and three co-founders started it in 2016. It mixes
+    investigative journalism, research projects, and policy work, for example on face
+    recognition, discrimination by algorithms, and the EU AI Act. It takes a clear
+    side: it wants algorithms not to "weaken justice." Most content is in English and
+    German.
+  start_with: Its investigative stories, for example the piece on Austria's job-seeker algorithm (also on this list).
+  level: intro
+  tags: [algorithms-and-society, policy-and-governance, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: One Useful Thing
+  author: Ethan Mollick
+  url: https://www.oneusefulthing.org
+  type: newsletter
+  description: >-
+    Ethan Mollick teaches management at the Wharton School and wrote the bestseller
+    Co-Intelligence. His newsletter takes "a research-based view" of what AI means for
+    work, education, and life. He tries out new AI models himself and explains plainly
+    what they can do. He writes from a practical user's angle, less about risks or
+    politics. Over 524,000 people subscribe.
+  start_with: '"An opinionated guide to which AI to use to do stuff" (July 2026)'
+  level: intro
+  tags: [work-and-labor, news-and-current-events]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Weizenbaum Institute
+  url: https://www.weizenbaum-institut.de/en/
+  type: research group
+  description: >-
+    A Berlin research institute, founded in 2017, that studies how digital technology
+    changes society. Seven universities and research centers run it together, among them
+    the WZB and Freie Universität Berlin. Researchers from sociology, law, ethics,
+    computer science, and design work on platforms, inequality, and democracy. It is
+    named after Joseph Weizenbaum, the computer pioneer who built the ELIZA chatbot and
+    later became a critic of his field. Most material is in German and English.
+  start_with: Its Policy Papers series
+  level: intermediate
+  tags: [algorithms-and-society, power-and-inequality, policy-and-governance]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Rest of World
+  url: https://restofworld.org
+  type: magazine
+  description: >-
+    A nonprofit news site, launched in 2020, that reports on technology outside the
+    West, from Africa and Asia to Latin America. It covers AI, gig work, Chinese tech
+    companies, and surveillance from the side of people who live with the technology.
+    Donors fund it, mainly the family foundation of founder Sophie Schmidt, daughter of
+    former Google CEO Eric Schmidt, not ads or subscriptions. Heads-up: it plans to stop
+    publishing as a standalone outlet at the end of January 2027.
+  start_with: Its AI Elections Tracker (2024)
+  level: intro
+  tags: [news-and-current-events, geopolitics, power-and-inequality]
+  added: 2026-12-12
+  checked: 2026-12-12
