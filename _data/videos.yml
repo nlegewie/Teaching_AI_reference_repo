@@ -160,39 +160,6 @@
   added: 2026-12-10
   checked: 2026-12-10
 
-- title: How I use LLMs
-  author: Andrej Karpathy
-  year: 2025
-  url: https://www.youtube.com/watch?v=EWvNQjAaOHw
-  type: video
-  length: "131 min"
-  description: >-
-    The practical follow-up to Karpathy's "Deep Dive" video. He shows how he uses
-    chatbots in his own life: when to pick a "thinking" model, how to use web search
-    and deep research tools, file uploads, memory, and custom instructions. Good if
-    you use ChatGPT or similar tools for your studies and want to use them better.
-    Easy to follow, and you can skip to the chapters you need.
-  level: intro
-  tags: [algorithms-and-society]
-  added: 2026-12-10
-  checked: 2026-12-10
-
-- title: "Neural Networks: Zero to Hero"
-  author: Andrej Karpathy
-  url: https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ
-  type: video
-  length: "8 videos, about 14 hours"
-  description: >-
-    A free course in which Karpathy builds neural networks from scratch in Python,
-    typing every line on screen. He starts with a tiny engine for learning from
-    errors (backpropagation) and ends with a small version of GPT and its tokenizer.
-    This is for you if you want to understand language models by building one. You
-    need to know some Python and a bit of calculus, and you should code along.
-  level: advanced
-  tags: [algorithms-and-society]
-  added: 2026-12-10
-  checked: 2026-12-10
-
 - title: AI Explained
   author: Philip (AI Explained)
   url: https://www.youtube.com/@aiexplained-official

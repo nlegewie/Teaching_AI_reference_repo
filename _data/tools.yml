@@ -323,3 +323,21 @@
   tags: [data-and-trends, work-and-labor, economics]
   added: 2026-12-12
   checked: 2026-12-12
+
+- title: "AI & Economy ATLAS"
+  author: Google
+  year: 2026
+  url: https://ai.google/economy/atlas/
+  type: dataset
+  description: >-
+    Company data: Google tracks how people use Gemini, AI Mode in Search, and the
+    Gemini API. The first report (July 2026) sorts about 15 million de-identified
+    conversations by occupation, task, and country. Over 86% of use happened outside
+    work. In a typical job, AI helped with about 21% of tasks, mostly brainstorming or
+    looking things up. You can explore the results in charts. Keep in
+    mind: it leaves out Workspace, and Google has a stake in how people see AI.
+  start_with: "[Google's blog post on the first report](https://blog.google/innovation-and-ai/technology/research/understanding-the-ai-economy/)"
+  level: intermediate
+  tags: [data-and-trends, work-and-labor, economics]
+  added: 2026-12-13
+  checked: 2026-12-13

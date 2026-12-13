@@ -106,22 +106,6 @@
   added: 2026-12-10
   checked: 2026-12-10
 
-- title: "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All"
-  author: Eli Lifland, Brendan Halstead, Daniel Kokotajlo and others (AI Futures Project)
-  year: 2026
-  url: https://blog.aifutures.org/p/q35-timelines-update-looks-like-the
-  type: article
-  description: >-
-    The team behind AI 2027 updates its forecasts. A November 2026 report by METR found
-    that AI is roughly doubling the speed of AI research at Anthropic. The authors now
-    expect an AI that outperforms the best human AI researchers in 2027 and call for
-    pausing or slowing frontier AI development. Very long and full of in-house
-    abbreviations (SAR, TED-AI, ECI). Read the AI 2027 entry first.
-  level: advanced
-  tags: [forecasting, risk-and-safety]
-  added: 2026-12-10
-  checked: 2026-12-10
-
 - title: "Updates from METR report: timelines vs intelligence explosion"
   author: Tom Davidson (Forethought)
   year: 2026
@@ -184,22 +168,6 @@
     minutes) and full of insider shorthand.
   level: advanced
   tags: [risk-and-safety, philosophy-and-ethics]
-  added: 2026-12-10
-  checked: 2026-12-10
-
-- title: AI is dramatically accelerating AI research right now
-  author: Ajeya Cotra
-  year: 2026
-  url: https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai
-  type: article
-  description: >-
-    Ajeya Cotra reads the November 2026 METR report on Anthropic as a turning point:
-    AI now makes AI research about twice as fast as a year earlier. If that speed-up
-    keeps compounding, a naive extrapolation points to superintelligence within a
-    year. Cotra concludes that the AI industry is nowhere near ready and asks for more
-    of the evidence to be made public. Written for readers who know AI safety jargon.
-  level: advanced
-  tags: [forecasting, risk-and-safety]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -312,22 +280,6 @@
     disappear. Short and clear, with a methods section for the stats-minded.
   level: intro
   tags: [work-and-labor, data-and-trends]
-  added: 2026-12-10
-  checked: 2026-12-10
-
-- title: Interviewing AI researchers on automation of AI R&D
-  author: David Owen (Epoch AI)
-  year: 2024
-  url: https://epoch.ai/publications/interviewing-ai-researchers-on-automation-of-ai-rnd
-  type: report
-  description: >-
-    Could AI soon do the work of AI researchers? David Owen interviewed eight AI
-    researchers from companies, nonprofits, and universities. Most expect AI to take
-    over coding and debugging first, which already eats most of their time. They
-    disagree on how fast the rest will follow. A rare look at how researchers see
-    their own work. Some machine learning terms go unexplained.
-  level: intermediate
-  tags: [forecasting, work-and-labor]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -462,22 +414,6 @@
   added: 2026-12-10
   checked: 2026-12-10
 
-- title: Is there a Half-Life for the Success Rates of AI Agents?
-  author: Toby Ord
-  year: 2025
-  url: https://www.tobyord.com/writing/half-life
-  type: article
-  description: >-
-    Ord offers a simple explanation for METR's finding that AI agents can handle ever
-    longer tasks: agents fail at a steady rate per minute of work, like radioactive
-    decay. That would let you predict how reliable they are on tasks of any length.
-    A 2026 update reports evidence against the steady rate. Uses formulas and
-    statistics (survival analysis).
-  level: advanced
-  tags: [data-and-trends, forecasting]
-  added: 2026-12-10
-  checked: 2026-12-10
-
 - title: "The most important graph in AI right now: time horizon"
   author: Benjamin Todd
   year: 2025
@@ -491,22 +427,6 @@
     way into the METR study, which is also on this list.
   level: intermediate
   tags: [data-and-trends, forecasting, work-and-labor]
-  added: 2026-12-10
-  checked: 2026-12-10
-
-- title: "How to make AI go well: a summary"
-  author: Benjamin Todd
-  year: 2025
-  url: https://benjamintodd.org/p/agi-guide-summary
-  type: article
-  description: >-
-    A summary of a career guide Todd was writing for 80,000 Hours. He argues that
-    advanced AI could arrive before 2030, that few people work on its risks, and that
-    this makes such work very valuable. Then he gives practical advice: what roles
-    exist (many are not technical), and how to switch into them at different career
-    stages. Written from an effective altruism view. Clearly structured.
-  level: intermediate
-  tags: [careers, risk-and-safety]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -555,22 +475,6 @@
     debates about AI scaling.
   level: advanced
   tags: [data-and-trends, economics]
-  added: 2026-12-10
-  checked: 2026-12-10
-
-- title: An FAQ on reinforcement learning environments
-  author: Jean-Stanislas Denain, Chris Barber (Epoch AI)
-  year: 2026
-  url: https://epoch.ai/gradient-updates/state-of-rl-envs
-  type: article
-  description: >-
-    AI companies now train models in simulated workplaces, such as a fake booking
-    website or spreadsheet, and reward them for finishing tasks. The authors talked to
-    18 people in this growing industry. They found a shift towards office tasks like
-    expense reports and a lot of money involved: one task often costs $200 to $2,000
-    to build. Shows where AI training is heading. Technical.
-  level: advanced
-  tags: [data-and-trends, work-and-labor]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -683,22 +587,6 @@
     reached its decision. Policy language, UK focus.
   level: intermediate
   tags: [policy-and-governance, algorithms-and-society]
-  added: 2026-12-10
-  checked: 2026-12-10
-
-- title: "Deliberative alignment: reasoning enables safer language models"
-  author: OpenAI (Melody Y. Guan and others)
-  year: 2024
-  url: https://openai.com/index/deliberative-alignment/
-  type: article
-  description: >-
-    How OpenAI teaches its reasoning models to follow safety rules. The models read
-    the written rules and think through them before they answer, instead of only
-    learning from examples. OpenAI says this makes them follow the rules more closely,
-    also in new situations. A company describing its own method, with a technical paper
-    behind it. Assumes you know how models are trained.
-  level: advanced
-  tags: [risk-and-safety]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -827,22 +715,6 @@
     ideas from information theory. Short but technical.
   level: advanced
   tags: [data-and-trends, forecasting]
-  added: 2026-12-10
-  checked: 2026-12-10
-
-- title: How Far Can AI Progress Before Hitting Effective Physical Limits?
-  author: Tom Davidson, Rose Hadshar, William MacAskill (Forethought)
-  year: 2025
-  url: https://www.forethought.org/research/how-far-can-ai-progress-before-hitting-effective-physical-limits
-  type: article
-  description: >-
-    If AI kept improving AI, chips, and chip factories, how far could it go before
-    physics stops it? The authors estimate a very long way, with room for many
-    trillion-fold gains in computing power. They call it a rough, low-confidence
-    research note. A companion to "Once AI Research is Automated, Will AI Progress
-    Accelerate?". Short but full of physics and compute terms.
-  level: advanced
-  tags: [forecasting]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -1802,5 +1674,23 @@
     the study rests on the company's internal data. An economics working paper.
   level: intermediate
   tags: [data-and-trends, economics, work-and-labor]
+  added: 2026-12-12
+  checked: 2026-12-12
+
+- title: Economic Policy for AGI
+  author: Julian Jacobs and Alex Imas (Google DeepMind)
+  year: 2026
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7470000
+  type: report
+  description: >-
+    Two Google DeepMind economists ask how governments should respond if advanced AI
+    pushes many people out of work. They rate 11 policies, from retraining to
+    universal basic income, and propose a package that grows step by step with the
+    damage. They are skeptical of basic income. One striking finding: the policies
+    the public likes most hold up worst across possible futures. Keep in mind the
+    authors work for an AI company. A 45-page working paper with US policy jargon.
+  start_with: The short essay version on the DeepMind Institute website (institute.deepmind.com)
+  level: intermediate
+  tags: [economics, policy-and-governance, work-and-labor]
   added: 2026-12-12
   checked: 2026-12-12
