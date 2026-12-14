@@ -1694,3 +1694,38 @@
   tags: [economics, policy-and-governance, work-and-labor]
   added: 2026-12-12
   checked: 2026-12-12
+
+- title: Preparing young people for work in the AI era
+  author: Josh Hillman (Ada Lovelace Institute)
+  year: 2026
+  url: https://www.adalovelaceinstitute.org/blog/preparing-young-people-for-work-in-the-ai-era/
+  type: article
+  description: >-
+    Josh Hillman asks what young people need when AI takes over the routine tasks that
+    beginners used to learn from. His answer: solid knowledge, AI literacy, and good
+    careers guidance. For him, AI literacy means "knowing how to question" AI, not just
+    using it. He also warns that AI could widen gaps between advantaged and
+    disadvantaged pupils. The text is about UK policy, so expect some terms from the
+    English school system. A 13-minute read.
+  level: intermediate
+  tags: [education, work-and-labor, policy-and-governance, power-and-inequality]
+  added: 2026-12-14
+  checked: 2026-12-14
+
+- title: "GPTs are GPTs: Labor market impact potential of LLMs"
+  author: Tyna Eloundou, Sam Manning, Pamela Mishkin, Daniel Rock (OpenAI, Centre for the Governance of AI, and Wharton School)
+  year: 2024
+  url: https://doi.org/10.1126/science.adj0998
+  type: article
+  description: >-
+    The authors ask which job tasks large language models could speed up by half. A
+    chatbot alone could affect most tasks in about 2% of US occupations. Add software
+    built on top of it, and the share rises to 46%. Higher-paid jobs tend to be more
+    exposed. Careful: "exposed" does not mean the job disappears. The ratings come from
+    humans and GPT-4, and two of the authors worked at OpenAI. Three dense pages in
+    Science, possibly behind a paywall.
+  start_with: The free 2023 preprint on arXiv (arxiv.org/abs/2303.10130), which is longer and has slightly different numbers
+  level: intermediate
+  tags: [work-and-labor, economics, data-and-trends]
+  added: 2026-12-14
+  checked: 2026-12-14
