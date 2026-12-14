@@ -193,7 +193,7 @@
     or criminal justice. They also argue that AI is not an existential risk: the danger
     lies in how people and companies use it. Clear and full of examples.
   level: intro
-  tags: [algorithms-and-society, risk-and-safety]
+  tags: [algorithms-and-society, risk-and-safety, how-ai-works]
   added: 2026-12-12
   checked: 2026-12-12
 
@@ -266,7 +266,7 @@
 - title: "Artificial Intelligence: A Guide for Thinking Humans"
   author: Melanie Mitchell
   year: 2019
-  url: https://www.penguin.co.uk/books/294649/artificial-intelligence/9780241404829.html
+  url: https://www.penguin.co.uk/books/294649/artificial-intelligence-by-mitchell-melanie/9780241404836
   type: book
   description: >-
     A computer scientist explains how today's AI works and where it falls short.
@@ -276,9 +276,9 @@
     Clear and patient, for readers with no technical background. Written before
     ChatGPT, so the parts on language models are dated.
   level: intro
-  tags: [philosophy-and-ethics]
+  tags: [philosophy-and-ethics, how-ai-works]
   added: 2026-12-12
-  checked: 2026-12-12
+  checked: 2026-12-14
 
 - title: "Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity"
   author: Daron Acemoglu, Simon Johnson

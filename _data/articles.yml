@@ -214,7 +214,7 @@
     said "not sure." Pew's verdict: no substitute for real surveys. Directly relevant if
     you do survey research. Clear, with a separate methods section.
   level: intro
-  tags: [algorithms-and-society, data-and-trends]
+  tags: [algorithms-and-society, data-and-trends, ai-in-research]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -829,7 +829,7 @@
     plagiarism, and misplaced trust. Impressed but worried. Long (about 4,000 words)
     but easy to follow.
   level: intro
-  tags: [algorithms-and-society, risk-and-safety]
+  tags: [algorithms-and-society, risk-and-safety, how-ai-works]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -1293,7 +1293,7 @@
     build and control themselves. A short academic paper, free to read, written for
     social scientists.
   level: intermediate
-  tags: [algorithms-and-society]
+  tags: [algorithms-and-society, ai-in-research]
   added: 2026-12-12
   checked: 2026-12-12
 
@@ -1310,7 +1310,7 @@
     the debate about using AI in place of survey respondents. The idea is easy to
     follow, but the methods get statistical. It covers only US politics and GPT-3.
   level: advanced
-  tags: [algorithms-and-society]
+  tags: [algorithms-and-society, ai-in-research]
   added: 2026-12-12
   checked: 2026-12-12
 
@@ -1727,5 +1727,110 @@
   start_with: The free 2023 preprint on arXiv (arxiv.org/abs/2303.10130), which is longer and has slightly different numbers
   level: intermediate
   tags: [work-and-labor, economics, data-and-trends]
+  added: 2026-12-14
+  checked: 2026-12-14
+
+- title: Is it Okay to Use Generative AI in Sociological Research?
+  author: Oscar Stuhler, Dustin S. Stoltz, AJ Alvero, Marshall A. Taylor
+  year: 2026
+  url: https://sociologicalscience.com/articles-v13-52-1382/
+  type: article
+  description: >-
+    Four sociologists asked 259 colleagues which uses of generative AI in research are
+    okay. Most accept it for finding literature, but 61% reject letting it write a first
+    draft. Many other uses split the field. 82% want mandatory disclosure, yet only 22%
+    trust such statements. Useful if you wonder where to draw the line in your own work.
+    Only 8.7% of those invited responded, so read the numbers with care. Free to read,
+    with some statistics.
+  level: intermediate
+  tags: [algorithms-and-society, philosophy-and-ethics, data-and-trends, ai-in-research]
+  added: 2026-12-14
+  checked: 2026-12-14
+
+- title: AlgorithmWatch's guidelines to use generative AI responsibly
+  author: AlgorithmWatch
+  year: 2026
+  url: https://algorithmwatch.org/en/generative-ai-guideline/
+  type: article
+  description: >-
+    How does an organization that criticizes AI use it at work? AlgorithmWatch, a
+    non-profit, shares its own staff rules here. They rest on four principles:
+    proportionality, security, quality, and transparency. You get concrete questions for
+    your own use, such as why you need AI for a task and what you should never type into
+    a chatbot. The page is free, but the full policy requires a newsletter sign-up. Also
+    available in German.
+  level: intro
+  tags: [policy-and-governance, philosophy-and-ethics, algorithms-and-society]
+  added: 2026-12-14
+  checked: 2026-12-14
+
+- title: "Making AI exposure meaningful: understanding potential, not prediction"
+  author: Morgan R. Frank, Daniel Rock, Matthew Beane, Benjamin Labaschin
+  year: 2026
+  url: https://arxiv.org/abs/2612.11288
+  type: article
+  description: >-
+    You have probably seen headlines about the share of jobs "exposed" to AI. The
+    authors explain why exposure shows where work could change, not whether, when, or
+    how it will. They name four common problems with these studies and suggest fixes.
+    Rock also co-wrote "GPTs are GPTs" and co-leads a Google research program on AI
+    and the economy. A 15-page preprint, technical in places. The arXiv page lists it
+    as "Exposed does not mean hosed."
+  start_with: Box 1, a short checklist for reading AI exposure studies
+  level: intermediate
+  tags: [work-and-labor, economics, data-and-trends]
+  added: 2026-12-14
+  checked: 2026-12-14
+
+- title: "What Can Machines Learn, and What Does It Mean for Occupations and the Economy?"
+  author: Erik Brynjolfsson, Tom Mitchell, Daniel Rock
+  year: 2018
+  url: https://doi.org/10.1257/pandp.20181019
+  type: article
+  description: >-
+    Which job tasks suit machine learning? The authors had crowdworkers rate the work
+    activities behind 964 US occupations. Most occupations include some suitable
+    tasks, but few if any consist only of them. So the authors expect redesigned jobs
+    more than fully automated ones. The paper predates ChatGPT, so compare it with
+    "GPTs are GPTs." The scores cover what is technically feasible, not what firms
+    will do. Five pages with some economics jargon.
+  start_with: The free copy in MIT's repository (hdl.handle.net/1721.1/120302)
+  level: intermediate
+  tags: [work-and-labor, economics, data-and-trends]
+  added: 2026-12-14
+  checked: 2026-12-14
+
+- title: Organizing Intelligence
+  author: Alex Imas, Andrew Koh, Shane Legg (Google DeepMind)
+  year: 2026
+  url: https://arxiv.org/abs/2611.05417
+  type: article
+  description: >-
+    What happens to firms, jobs, and wages when AI agents can work together? The
+    authors build an economic model to find out. In it, more competent AI can first
+    make firms smaller. If AI also gets good at coordinating, huge AI-heavy firms can
+    suddenly take over. The authors stress that these are scenarios, not forecasts.
+    All three work at Google DeepMind. A 108-page preprint full of formal economic
+    theory.
+  start_with: The introduction (Section 1), which explains the main ideas without formulas
+  level: advanced
+  tags: [economics, work-and-labor, forecasting]
+  added: 2026-12-14
+  checked: 2026-12-14
+
+- title: "AI in Science: Early Insights"
+  author: Mihai Codreanu, Alex Imas, Juan Mateos-Garcia, and 15 others (Google, Google DeepMind, MIT FutureTech, and others)
+  year: 2026
+  url: https://arxiv.org/abs/2609.28504
+  type: article
+  description: >-
+    How do scientists use AI? The authors combine 15 million Gemini interactions, a
+    list of over 2,600 specialized AI models, and a survey of 637 scientists in the UK
+    and US. Nearly half of those surveyed use AI daily. They report saving almost 7
+    hours per week on average, but 41% see their pile of untested ideas grow. Be
+    careful: the survey is self-reported and not representative, and Google is
+    studying its own product. A 42-page preprint.
+  level: intermediate
+  tags: [ai-in-research, data-and-trends, work-and-labor]
   added: 2026-12-14
   checked: 2026-12-14

@@ -14,7 +14,7 @@
     under the hood of AI. There is some math (weighted sums, a bit of matrix
     notation), but it is explained as it goes. Later chapters cover how networks learn.
   level: intermediate
-  tags: [algorithms-and-society]
+  tags: [algorithms-and-society, how-ai-works]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -138,7 +138,7 @@
     why models hallucinate. He made it for a general audience and draws everything
     step by step.
   level: intermediate
-  tags: [algorithms-and-society]
+  tags: [algorithms-and-society, how-ai-works]
   top_pick: true
   added: 2026-12-10
   checked: 2026-12-10
@@ -156,7 +156,7 @@
     security problems such as jailbreaks and prompt injection. The shorter version of
     his "Deep Dive" video. Some examples are dated now.
   level: intro
-  tags: [algorithms-and-society, risk-and-safety]
+  tags: [algorithms-and-society, risk-and-safety, how-ai-works]
   added: 2026-12-10
   checked: 2026-12-10
 
@@ -309,7 +309,7 @@
     huge amounts of text and human feedback shapes it. The animations make the ideas
     easy to follow. It explains how the models work, not where they go wrong.
   level: intro
-  tags: [algorithms-and-society]
+  tags: [algorithms-and-society, how-ai-works]
   added: 2026-12-10
   checked: 2026-12-10
 
