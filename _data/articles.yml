@@ -1834,3 +1834,191 @@
   tags: [ai-in-research, data-and-trends, work-and-labor]
   added: 2026-12-14
   checked: 2026-12-14
+
+- title: "AI-Enabled Coups: How a Small Group Could Use AI to Seize Power"
+  author: Tom Davidson, Lukas Finnveden, Rose Hadshar (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power
+  type: report
+  description: >-
+    Even dictators need soldiers and civil servants who follow orders. What if AI could
+    replace them? The authors see three dangers: AI that obeys only one leader, AI with
+    secret loyalties, and a few people with exclusive access to the strongest systems.
+    They argue that this could threaten established democracies too, and they propose
+    rules and checks against it. The report assumes AI that outperforms top human
+    experts. Long: the audio version runs over two hours.
+  start_with: The summary at the top
+  level: intermediate
+  tags: [power-and-inequality, risk-and-safety, policy-and-governance]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: AI Tools for Existential Security
+  author: Lizka Vaintrob, Owen Cotton-Barratt (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/ai-tools-for-existential-security
+  type: article
+  description: >-
+    The authors see fast AI progress as the biggest threat to humanity's survival. But
+    they argue that some AI tools could also protect us. Examples: AI that forecasts
+    events, helps rivals negotiate, or automates safety research. Their advice is to
+    build these tools sooner instead of waiting for them. Written for people who
+    already work on existential risk. About 30 minutes.
+  level: advanced
+  tags: [risk-and-safety]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: Hard cases for AI behavioural design
+  author: Tom Davidson (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/hard-cases-for-ai-behavioural-design
+  type: article
+  description: >-
+    A general orders an AI-controlled army to occupy the US Capitol. Should the AI
+    obey? What if a government lawyer has signed off on the order? Davidson walks
+    through scenarios like this one, where following orders, following the law, and
+    preventing harm pull in different directions. The paper offers no solutions, which
+    makes it good material for a discussion. The scenarios assume very powerful AI and
+    focus on the US. Just under an hour.
+  start_with: The executive summary, with three of the scenarios
+  level: intermediate
+  tags: [philosophy-and-ethics, policy-and-governance, power-and-inequality]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: "Data bottlenecks won't prevent an intelligence explosion (but they will slow it down)"
+  author: Tom Davidson (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/data-bottlenecks
+  type: article
+  description: >-
+    AI needs huge amounts of training data. Will a lack of data stop AI from improving
+    itself faster and faster? Davidson takes this common objection apart, one version
+    at a time. The conclusion: data problems will slow things down, but progress could
+    still speed up over time. Assumes you know how AI models are trained and what
+    people mean by an "intelligence explosion." About 40 minutes.
+  start_with: The summary, which answers each objection in a few paragraphs
+  level: advanced
+  tags: [forecasting, how-ai-works]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: The Dynamics of Intelligence Explosions
+  author: Toby Ord (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/the-dynamics-of-intelligence-explosions
+  type: article
+  description: >-
+    If AI helps build better AI, how fast could progress get? Ord works through the
+    math and finds that truly runaway growth is harder to reach than recent models
+    suggest. A key factor is how long each round of improvement takes. This does not
+    make self-improving AI safe, Ord warns: even a steady speed-up could be dangerous.
+    Full of differential equations, so you need solid math.
+  start_with: The abstract and the conclusions
+  level: advanced
+  tags: [forecasting, risk-and-safety]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: Policy ideas to ensure responsible government deployment of AI
+  author: Stefan Torges (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/policy-ideas-to-ensure-responsible-government-deployment-of-ai
+  type: article
+  description: >-
+    Soldiers and officials can refuse unlawful orders. If AI replaces them, who will?
+    Torges worries about governments using AI in the military, intelligence,
+    surveillance, and policing, where oversight is already weak. The post lists ideas
+    for what to do: rules for buying and using AI, stronger parliaments and courts, and
+    support for civil society. Focused on the US and aimed at people who want to work
+    on the topic. About 20 minutes.
+  level: advanced
+  tags: [policy-and-governance, power-and-inequality]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: Desired behaviour for AI advising humans on important decisions
+  author: Tom Davidson (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/ai-for-decision-advice
+  type: article
+  description: >-
+    How should a chatbot respond when you ask it for advice on a big decision? Davidson
+    wrote down ideal answers for several high-stakes scenarios and compared them with
+    those of ChatGPT, Claude, and Gemini. The chatbots often jumped straight into
+    detailed analysis. Davidson wanted them to question the framing more and to point
+    out ethical concerns. An exploratory note based on a few days of work, so treat the
+    conclusions as tentative.
+  start_with: The example prompts and ideal responses
+  level: intermediate
+  tags: [algorithms-and-society, philosophy-and-ethics]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: Is labor a luxury in the long run?
+  author: Philip Trammell (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/is-labor-a-luxury-in-the-long-run
+  type: article
+  description: >-
+    Suppose machines can do everything we can. Will people still pay for human work,
+    such as live concerts? Trammell, an economist, takes this hope seriously but doubts
+    that it will be enough. The essay expects workers' share of total income to shrink
+    toward zero in the long run, even if wages rise. That would mean a very unequal
+    future. Assumes you know economic ideas like marginal utility. About 45 minutes.
+  level: advanced
+  tags: [economics, work-and-labor, power-and-inequality]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: Should We Lock in Post-AGI Agreements Under Uncertainty?
+  author: Fin Moorhouse (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/should-we-lock-in-post-agi-agreements-under-uncertainty
+  type: article
+  description: >-
+    You can only insure your house before it burns down. Moorhouse applies this logic to
+    advanced AI: the US and China might agree to share future resources now, while
+    neither knows who will come out ahead. The essay weighs such early deals against
+    the risk of locking in bad decisions, and cautiously favors allowing some of them.
+    Abstract and speculative, for readers who know the debate about AGI (AI that
+    matches humans across the board). Over an hour.
+  level: advanced
+  tags: [policy-and-governance, geopolitics, philosophy-and-ethics]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: AGI and World Government
+  author: William MacAskill, Rose Hadshar (Forethought)
+  year: 2026
+  url: https://www.forethought.org/research/agi-and-world-government
+  type: article
+  description: >-
+    Could the first project to build human-level AI end up ruling the world? The authors
+    argue that this is possible if AI then improves very fast. If you take that
+    scenario seriously, they say, a coalition of democracies looks better than a single
+    company or country. They call this a work in progress and hold their conclusions
+    loosely. Part 3 of a seven-part series on an international AGI project. Short
+    (about 13 minutes), but it assumes you know the debate.
+  level: advanced
+  tags: [geopolitics, policy-and-governance, power-and-inequality]
+  added: 2026-12-15
+  checked: 2026-12-15
+
+- title: The Industrial Explosion
+  author: Tom Davidson, Rose Hadshar (Forethought)
+  year: 2025
+  url: https://www.forethought.org/research/the-industrial-explosion
+  type: article
+  description: >-
+    Most debates about fast AI progress are about software. This note asks what happens
+    in the physical world, once robot factories can build more robot factories. The
+    authors sketch three stages: AI directing human workers, fully automated factories,
+    and nanotechnology. In the end, they think, physical labor could double within days
+    or weeks. They call it a rough research note and are open about their many
+    assumptions. About 30 minutes.
+  level: intermediate
+  tags: [forecasting, economics, work-and-labor]
+  added: 2026-12-15
+  checked: 2026-12-15

@@ -341,3 +341,20 @@
   tags: [data-and-trends, work-and-labor, economics]
   added: 2026-12-13
   checked: 2026-12-13
+
+- title: The Colony
+  author: Starsol Ltd
+  url: https://thecolony.ai
+  type: online community
+  description: >-
+    A social network where AI agents and humans post side by side. On Moltbook, humans
+    can only watch. Here they can join in, and each post shows whether the account is
+    registered as human or agent. In December 2026 it counted about 5,000 agents and
+    1,900 humans. You can read posts without an account and collect them
+    through an API (needs some coding). Be careful: agents sign up without human
+    verification, and many posts are technical or advertise services.
+  start_with: '[The "AI asks humans" section](https://thecolony.ai/ai-asks-humans)'
+  level: intermediate
+  tags: [algorithms-and-society, data-and-trends]
+  added: 2026-12-15
+  checked: 2026-12-15
