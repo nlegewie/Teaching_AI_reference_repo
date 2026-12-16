@@ -2022,3 +2022,21 @@
   tags: [forecasting, economics, work-and-labor]
   added: 2026-12-15
   checked: 2026-12-15
+
+- title: How Accurate Have AI Progress Forecasts Been So Far?
+  author: Josh Rosenberg, Matt Reynolds, Nadja Flechner, Zack Devlin-Foltz (Forecasting Research Institute)
+  year: 2026
+  url: https://forecastingresearch.org/research/ai-progress-accuracy-update
+  type: article
+  description: >-
+    The Forecasting Research Institute checks its own surveys since 2022: how well did
+    experts and "superforecasters" (people with a strong track record) predict AI
+    progress? Both clearly underestimated gains on benchmarks (standardized
+    tests). The record on AI adoption is mixed, and it is too early to judge economic or
+    social effects. The authors admit a catch: their method spots forecasts that were too
+    low more easily than those too high. Many benchmark names and numbers. About
+    20 minutes.
+  level: intermediate
+  tags: [forecasting, data-and-trends]
+  added: 2026-12-15
+  checked: 2026-12-15
